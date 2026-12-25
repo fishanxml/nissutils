@@ -1,0 +1,242 @@
+group,word_address,bit,name,byte_address,byte_mask,set_in_stock
+DTC 1,0xB460,4,P1212 - ABS/TCS Communication Line,0xB463,0x10,1
+DTC 1,0xB460,8,"P1168 - Closed Loop, Bank 2",0xB462,0x01,1
+DTC 1,0xB460,9,"P1148 - Closed Loop, Bank 1",0xB462,0x02,1
+DTC 1,0xB460,14,P0400 - Exhaust Gas Recirculation Flow Malfunction,0xB462,0x40,0
+DTC 1,0xB460,15,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB462,0x80,0
+DTC 1,0xB460,16,P1217 - Engine Coolant Temperature,0xB461,0x01,1
+DTC 1,0xB460,25,P1211 - ABS/TCS Control Unit,0xB460,0x02,1
+DTC 1,0xB460,28,P0500 - Vehicle Speed Sensor Malfunction,0xB460,0x10,1
+DTC 2,0xB464,2,P0173 - Fuel Trim Malfunction (Bank 2),0xB467,0x04,0
+DTC 2,0xB464,6,P0335 - Crankshaft Position Sensor A Circuit Malfunction,0xB467,0x40,0
+DTC 2,0xB464,10,P0170 - Fuel Trim Malfunction (Bank 1),0xB466,0x04,0
+DTC 2,0xB464,13,P0430 - Catalyst System Efficiency Below Threshold (Bank 2),0xB466,0x20,1
+DTC 2,0xB464,14,P0420 - Catalyst System Efficiency Below Threshold (Bank 1),0xB466,0x40,1
+DTC 2,0xB464,15,P0300 - Random/Multiple Cylinder Misfire Detected,0xB466,0x80,1
+DTC 2,0xB464,16,P0301 - Cylinder 1 Misfire Detected,0xB465,0x01,1
+DTC 2,0xB464,17,P0302 - Cylinder 2 Misfire Detected,0xB465,0x02,1
+DTC 2,0xB464,18,P0303 - Cylinder 3 Misfire Detected,0xB465,0x04,1
+DTC 2,0xB464,19,P0304 - Cylinder 4 Misfire Detected,0xB465,0x08,1
+DTC 2,0xB464,20,P0305 - Cylinder 5 Misfire Detected,0xB465,0x10,1
+DTC 2,0xB464,21,P0306 - Cylinder 6 Misfire Detected,0xB465,0x20,1
+DTC 3,0xB468,0,P0710 - Transmission Fluid Temperature Sensor Circuit Malfunction,0xB46B,0x01,0
+DTC 3,0xB468,1,P0725 - Engine Speed input Circuit Malfunction,0xB46B,0x02,0
+DTC 3,0xB468,2,P1705 - Throttle Position Sensor,0xB46B,0x04,0
+DTC 3,0xB468,3,P0745 - Pressure Control Solenoid Malfunction,0xB46B,0x08,0
+DTC 3,0xB468,4,P0740 - Torque Converter Clutch Circuit Malfuction,0xB46B,0x10,0
+DTC 3,0xB468,5,P1760 - Overrun Clutch S/V,0xB46B,0x20,0
+DTC 3,0xB468,7,P0755 - Shift Solenoid B Malfunction,0xB46B,0x80,0
+DTC 3,0xB468,8,P0750 - Shift Solenoid A Malfunction,0xB46A,0x01,0
+DTC 3,0xB468,9,P0744 - Torque Converter Clutch Circuit Intermittent,0xB46A,0x02,0
+DTC 3,0xB468,10,P0734 - Gear 4 Incorrect ratio,0xB46A,0x04,0
+DTC 3,0xB468,11,P0733 - Gear 3 Incorrect ratio,0xB46A,0x08,0
+DTC 3,0xB468,12,P0732 - Gear 2 Incorrect ratio,0xB46A,0x10,0
+DTC 3,0xB468,13,P0731 - Gear 1 Incorrect ratio,0xB46A,0x20,0
+DTC 3,0xB468,14,P0720 - Output Speed Sensor Circuit Malfunction,0xB46A,0x40,0
+DTC 3,0xB468,15,P0705 - Transmission Range Sensor Circuit malfunction (PRNDL Input),0xB46A,0x80,0
+DTC 3,0xB468,21,P0850 - Park/Neutral Switch Input Circuit,0xB469,0x20,1
+DTC 3,0xB468,24,P0125 - Insufficient Coolant Temperature for Closed Loop Fuel Control,0xB468,0x01,1
+DTC 4,0xB46C,0,P0455 - Evaporative Emission Control System Leak Detected (gross leak),0xB46F,0x01,1
+DTC 4,0xB46C,1,P0448 - Evaporative Emission Control System Vent Control Circuit Shorted,0xB46F,0x02,1
+DTC 4,0xB46C,2,P0443 - Evaporative Emission Control System Purge Control Valve Circuit Malfunction,0xB46F,0x04,1
+DTC 5,0xB470,3,P0081 - Intake Valve Control Solenoid Circuit (Bank 2),0xB473,0x08,1
+DTC 5,0xB470,4,P0075 - Intake Valve Control Solenoid Circuit (Bank 1),0xB473,0x10,1
+DTC 5,0xB470,7,P0403 - Exhaust Gas Recirculation Circuit Malfunction,0xB473,0x80,0
+DTC 5,0xB470,10,P1402 - EGR System,0xB472,0x04,0
+DTC 5,0xB470,31,P0447 - Evaporative Emission Control System Vent Control Circuit Open,0xB470,0x80,0
+DTC 6,0xB474,4,P0460 - Fuel Level Sensor Circuit Malfunction,0xB477,0x10,1
+DTC 6,0xB474,5,P0461 - Fuel Level Sensor Circuit Range/Performance,0xB477,0x20,1
+DTC 6,0xB474,18,P0778 - Pressure Control Solenoid 'B' Electrical,0xB475,0x04,0
+DTC 6,0xB474,19,P0776 - Pressure Control Solenoid 'B' Performance or Stuck Off,0xB475,0x08,0
+DTC 6,0xB474,20,P0746 - Pressure Control Solenoid Performance or Stuck Off,0xB475,0x10,0
+DTC 6,0xB474,21,P0744 - Torque Converter Clutch Circuit Intermittent,0xB475,0x20,0
+DTC 6,0xB474,24,P0745 - Pressure Control Solenoid Malfunction,0xB474,0x01,0
+DTC 6,0xB474,25,P0740 - Torque Converter Clutch Circuit Malfuction,0xB474,0x02,0
+DTC 6,0xB474,28,P0715 - Input/Turbine Speed Sensor Circuit Malfunction,0xB474,0x10,0
+DTC 6,0xB474,31,P1800 - VIAS Control Solenoid Valve,0xB474,0x80,0
+DTC 7,0xB478,0,U1000 - CAN Communication Fault,0xB47B,0x01,1
+DTC 7,0xB478,1,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x02,1
+DTC 7,0xB478,2,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x04,1
+DTC 7,0xB478,3,U1001 - CAN Communication Line,0xB47B,0x08,1
+DTC 7,0xB478,4,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x10,1
+DTC 7,0xB478,5,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x20,1
+DTC 7,0xB478,6,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x40,1
+DTC 7,0xB478,7,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47B,0x80,1
+DTC 7,0xB478,8,P0550 - Power Steering Pressure Sensor Circuit Malfunction,0xB47A,0x01,1
+DTC 7,0xB478,24,P0335 - Crankshaft Position Sensor A Circuit Malfunction,0xB478,0x01,1
+DTC 7,0xB478,25,P0335 - Crankshaft Position Sensor A Circuit Malfunction,0xB478,0x02,1
+DTC 7,0xB478,26,P0335 - Crankshaft Position Sensor A Circuit Malfunction,0xB478,0x04,1
+DTC 7,0xB478,27,P0340 - Camshaft Position Sensor Circuit Malfunction (Bank 1),0xB478,0x08,1
+DTC 7,0xB478,28,P0340 - Camshaft Position Sensor Circuit Malfunction (Bank 1),0xB478,0x10,1
+DTC 7,0xB478,29,P0340 - Camshaft Position Sensor Circuit Malfunction (Bank 1),0xB478,0x20,1
+DTC 8,0xB47C,0,P0120 - Throttle/Petal Position Sensor/Switch A Circuit Malfunction,0xB47F,0x01,0
+DTC 8,0xB47C,1,P0120 - Throttle/Petal Position Sensor/Switch A Circuit Malfunction,0xB47F,0x02,0
+DTC 8,0xB47C,4,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB47F,0x10,1
+DTC 8,0xB47C,8,P0120 - Throttle/Petal Position Sensor/Switch A Circuit Malfunction,0xB47E,0x01,0
+DTC 9,0xB480,5,P1805 - Brake Switch/Circuit 2,0xB483,0x20,1
+DTC 9,0xB480,9,P1715 - Input Speed Sensor (Turbine Revolution Sensor),0xB482,0x02,0
+DTC 9,0xB480,10,P1720 - Vehicle Speed Sensor - Automatic Transmission Output,0xB482,0x04,0
+DTC 9,0xB480,12,P1780 - Shift Change Signal,0xB482,0x10,0
+DTC 9,0xB480,16,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB481,0x01,1
+DTC 9,0xB480,17,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB481,0x02,1
+DTC 9,0xB480,18,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB481,0x04,1
+DTC 9,0xB480,19,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB481,0x08,1
+DTC 9,0xB480,25,P2101 - Electric Throttle Control Function,0xB480,0x02,1
+DTC 9,0xB480,26,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB480,0x04,1
+DTC 9,0xB480,27,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB480,0x08,1
+DTC 9,0xB480,28,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB480,0x10,1
+DTC 9,0xB480,29,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB480,0x20,1
+DTC 9,0xB480,31,P2101 - Electric Throttle Control Function,0xB480,0x80,1
+DTC 10,0xB484,12,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB486,0x10,1
+DTC 10,0xB484,16,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x01,1
+DTC 10,0xB484,17,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x02,1
+DTC 10,0xB484,18,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x04,1
+DTC 10,0xB484,19,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x08,1
+DTC 10,0xB484,22,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x40,1
+DTC 10,0xB484,23,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB485,0x80,1
+DTC 10,0xB484,25,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB484,0x02,1
+DTC 10,0xB484,26,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB484,0x04,1
+DTC 10,0xB484,28,P0603 - Internal Control Module Keep Alive Memory (KAM) Error,0xB484,0x10,1
+DTC 10,0xB484,29,P2119 - Electric Throttle Control Actuator,0xB484,0x20,1
+DTC 10,0xB484,30,P2119 - Electric Throttle Control Actuator,0xB484,0x40,1
+DTC 10,0xB484,31,P2119 - Electric Throttle Control Actuator,0xB484,0x80,1
+DTC 11,0xB488,2,P0130 - O2 Sensor Circuit Malfunction (Bank 1 Sensor 1),0xB48B,0x04,1
+DTC 11,0xB488,4,P2A00 - AFR Sensor 1 Bank 1 Circuit Range/Performance,0xB48B,0x10,1
+DTC 11,0xB488,5,P2A00 - AFR Sensor 1 Bank 1 Circuit Range/Performance,0xB48B,0x20,1
+DTC 11,0xB488,6,P0132 - O2 Sensor Circuit High Voltage (Bank 1 Sensor 1),0xB48B,0x40,1
+DTC 11,0xB488,7,P0131 - O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1),0xB48B,0x80,1
+DTC 11,0xB488,8,P0345 - Camshaft Position Sensor 'A' Circuit (Bank 2),0xB48A,0x01,1
+DTC 11,0xB488,9,P0345 - Camshaft Position Sensor 'A' Circuit (Bank 2),0xB48A,0x02,1
+DTC 11,0xB488,10,P0345 - Camshaft Position Sensor 'A' Circuit (Bank 2),0xB48A,0x04,1
+DTC 11,0xB488,24,U1000 - CAN Communication Fault,0xB488,0x01,0
+DTC 11,0xB488,25,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB488,0x02,1
+DTC 11,0xB488,26,P1568 - ICC (Intelligent Cruise Control),0xB488,0x04,0
+DTC 11,0xB488,27,P1574 - ASCD Vehicle Speed Sensor,0xB488,0x08,1
+DTC 11,0xB488,28,P1572 - ASCD Brake Switch,0xB488,0x10,1
+DTC 11,0xB488,29,P1564 - ASCD Steering Switch,0xB488,0x20,1
+DTC 11,0xB488,30,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB488,0x40,1
+DTC 11,0xB488,31,P0605 - Internal Control Module Read Only Memory (ROM) Error,0xB488,0x80,1
+DTC 12,0xB48C,3,P0700 - Transmission Control System Malfunction,0xB48F,0x08,0
+DTC 12,0xB48C,4,P1772 - Low Coast Brake Solenoid Valve,0xB48F,0x10,0
+DTC 12,0xB48C,5,P1774 - Low Coast Brake Solenoid Valve Function,0xB48F,0x20,0
+DTC 12,0xB48C,6,P1752 - Input Clutch Solenoid Valve,0xB48F,0x40,0
+DTC 12,0xB48C,7,P1754 - Input Clutch Solenoid Valve Function,0xB48F,0x80,0
+DTC 12,0xB48C,8,P1757 - Front Brake Solenoid Valve,0xB48E,0x01,0
+DTC 12,0xB48C,9,P1759 - Front Brake Solenoid Valve Function,0xB48E,0x02,0
+DTC 12,0xB48C,10,P1762 - Direct Clutch Solenoid Valve,0xB48E,0x04,0
+DTC 12,0xB48C,11,P1764 - Direct Clutch Solenoid Valve Function,0xB48E,0x08,0
+DTC 12,0xB48C,12,P1767 - High and Low Reverse Clutch Solenoid Valve,0xB48E,0x10,0
+DTC 12,0xB48C,13,P1769 - High and Low Reverse Clutch Solenoid Valve Function,0xB48E,0x20,0
+DTC 12,0xB48C,14,P1730 - Automatic Transmission Interlock,0xB48E,0x40,0
+DTC 12,0xB48C,15,P0717 - Input/Turbine Speed Sensor Circuit No Signal,0xB48E,0x80,0
+DTC 12,0xB48C,26,P0150 - O2 Sensor Circuit Malfunction (Bank 2 Sensor 1),0xB48C,0x04,1
+DTC 12,0xB48C,28,P2A03 - AFR Sensor 1 Bank 2 Circuit Range/Performance,0xB48C,0x10,1
+DTC 12,0xB48C,29,P2A03 - AFR Sensor 1 Bank 2 Circuit Range/Performance,0xB48C,0x20,1
+DTC 12,0xB48C,30,P0152 - O2 Sensor Circuit High Voltage (Bank 2 Sensor 1),0xB48C,0x40,1
+DTC 12,0xB48C,31,P0151 - O2 Sensor Circuit Low Voltage (Bank 2 Sensor 1),0xB48C,0x80,1
+DTC 13,0xB490,0,P0333 - Knock Sensor 2 Circuit High Input (Bank 2),0xB493,0x01,0
+DTC 13,0xB490,1,P0332 - Knock Sensor 2 Circuit Low Input (Bank 2),0xB493,0x02,0
+DTC 13,0xB490,2,P0328 - Knock Sensor 1 Circuit High Input (Bank 1 or Single Sensor),0xB493,0x04,1
+DTC 13,0xB490,3,P0327 - Knock Sensor 1 Circuit Low Input (Bank 1 or Single Sensor),0xB493,0x08,1
+DTC 13,0xB490,4,P0057 - Heated O2 Sensor Heater Control Circuit Low (Bank 2 Sensor 2),0xB493,0x10,1
+DTC 13,0xB490,5,P0037 - Heated O2 Sensor Heater Control Circuit Low (Bank 1 Sensor 2),0xB493,0x20,1
+DTC 13,0xB490,6,P0058 - Heated O2 Sensor Heater Control Circuit High (Bank 2 Sensor 2),0xB493,0x40,1
+DTC 13,0xB490,7,P0038 - Heated O2 Sensor Heater Control Circuit High (Bank 1 Sensor 2),0xB493,0x80,1
+DTC 13,0xB490,8,P0158 - O2 Sensor Circuit High Voltage (Bank 2 Sensor 2),0xB492,0x01,1
+DTC 13,0xB490,9,P0138 - O2 Sensor Circuit High Voltage (Bank 1 Sensor 2),0xB492,0x02,1
+DTC 13,0xB490,10,P0157 - O2 Sensor Circuit Low Voltage (Bank 2 Sensor 2),0xB492,0x04,1
+DTC 13,0xB490,11,P0137 - O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2),0xB492,0x08,1
+DTC 13,0xB490,12,P0158 - O2 Sensor Circuit High Voltage (Bank 2 Sensor 2),0xB492,0x10,1
+DTC 13,0xB490,13,P0138 - O2 Sensor Circuit High Voltage (Bank 1 Sensor 2),0xB492,0x20,1
+DTC 13,0xB490,14,P0159 - O2 Sensor Circuit Slow Response (Bank 2 Sensor 2),0xB492,0x40,1
+DTC 13,0xB490,15,P0139 - O2 Sensor Circuit Slow Response (Bank 1 Sensor 2),0xB492,0x80,1
+DTC 13,0xB490,16,P0507 - Idle Control System RPM Higher Than Expected,0xB491,0x01,1
+DTC 13,0xB490,17,P0506 - Idle Control System RPM Lower Than Expected,0xB491,0x02,1
+DTC 14,0xB494,2,P0021 - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 2),0xB497,0x04,1
+DTC 14,0xB494,3,P0011 - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1),0xB497,0x08,1
+DTC 14,0xB494,4,P0174 - System too Lean (Bank 2),0xB497,0x10,1
+DTC 14,0xB494,5,P0175 - System too Rich (Bank 2),0xB497,0x20,1
+DTC 14,0xB494,6,P0171 - System too Lean (Bank 1),0xB497,0x40,1
+DTC 14,0xB494,7,P0172 - System too Rich (Bank 1),0xB497,0x80,1
+DTC 14,0xB494,8,P0128 - Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature),0xB496,0x01,1
+DTC 14,0xB494,9,P0445 - Evaporative Emission Control System Purge Control Valve Circuit Shorted,0xB496,0x02,1
+DTC 14,0xB494,10,P0444 - Evaporative Emission Control System Purge Control Valve Circuit Open,0xB496,0x04,1
+DTC 14,0xB494,11,P0463 - Fuel Level Sensor Circuit High Input,0xB496,0x08,1
+DTC 14,0xB494,12,P0462 - Fuel Level Sensor Circuit Low Input,0xB496,0x10,1
+DTC 14,0xB494,13,P0183 - Fuel Temperature Sensor A Circuit High Input,0xB496,0x20,1
+DTC 14,0xB494,14,P0182 - Fuel Temperature Sensor A Circuit Low Input,0xB496,0x40,1
+DTC 14,0xB494,15,P0181 - Fuel Temperature Sensor A Circuit Range/Performance,0xB496,0x80,1
+DTC 14,0xB494,16,P0451 - Evaporative Emission Control System Pressure Sensor Range/Performance,0xB495,0x01,1
+DTC 14,0xB494,17,P0127 - Intake Air Temperature Too High,0xB495,0x02,1
+DTC 14,0xB494,18,P0113 - Intake Air Temperature Circuit High Input,0xB495,0x04,1
+DTC 14,0xB494,19,P0112 - Intake Air Temperature Circuit Low Input,0xB495,0x08,1
+DTC 14,0xB494,20,P0406 - Exhaust Gas Recirculation Sensor A Circuit High,0xB495,0x10,0
+DTC 14,0xB494,21,P0405 - Exhaust Gas Recirculation Sensor A Circuit Low,0xB495,0x20,0
+DTC 14,0xB494,22,P0118 - Engine Coolant Temperature Circuit High Input,0xB495,0x40,1
+DTC 14,0xB494,23,P0117 - Engine Coolant Temperature Circuit Low Input,0xB495,0x80,1
+DTC 14,0xB494,24,P0350 - Ignition Coil Primary/Secondary Circuit Malfunction,0xB494,0x01,0
+DTC 14,0xB494,26,P0103 - Mass or Volume Air Flow Circuit High Input,0xB494,0x04,1
+DTC 14,0xB494,27,P0102 - Mass or Volume Air Flow Circuit Low Input,0xB494,0x08,1
+DTC 14,0xB494,28,P0101 - Mass or Volume Air Flow Circuit Range/Performance Problem,0xB494,0x10,1
+DTC 14,0xB494,29,P0123 - Throttle/Petal Position Sensor/Switch A Circuit High Input,0xB494,0x20,0
+DTC 14,0xB494,30,P0122 - Throttle/Petal Position Sensor/Switch A Circuit Low Input,0xB494,0x40,0
+DTC 14,0xB494,31,P0121 - Throttle/Petal Position Sensor/Switch A Circuit Range/Performance Problem,0xB494,0x80,0
+DTC 15,0xB498,0,P1226 - Closed Throttle Position Learning,0xB49B,0x01,1
+DTC 15,0xB498,1,P1225 - Closed Throttle Position Learning,0xB49B,0x02,1
+DTC 15,0xB498,3,P2135 - Throttle Position Sensor,0xB49B,0x08,1
+DTC 15,0xB498,4,P0122 - Throttle/Petal Position Sensor/Switch A Circuit Low Input,0xB49B,0x10,1
+DTC 15,0xB498,5,P0123 - Throttle/Petal Position Sensor/Switch A Circuit High Input,0xB49B,0x20,1
+DTC 15,0xB498,6,P0222 - Throttle/Pedal Position Sensor/Switch B Circuit Low Input,0xB49B,0x40,1
+DTC 15,0xB498,7,P0223 - Throttle/Pedal Position Sensor/Switch B Circuit High Input,0xB49B,0x80,1
+DTC 15,0xB498,8,P0643 - Sensor Power Supply,0xB49A,0x01,1
+DTC 15,0xB498,11,P2138 - Accelerator Pedal Position Sensor,0xB49A,0x08,1
+DTC 15,0xB498,12,P2127 - Accelerator Pedal Position Sensor 2,0xB49A,0x10,1
+DTC 15,0xB498,13,P2128 - Accelerator Pedal Position Sensor 2,0xB49A,0x20,1
+DTC 15,0xB498,14,P2122 - Accelerator Pedal Position Sensor,0xB49A,0x40,1
+DTC 15,0xB498,15,P2123 - Accelerator Pedal Position Sensor,0xB49A,0x80,1
+DTC 15,0xB498,19,P0505 - Idle Control System Malfunction,0xB499,0x08,0
+DTC 15,0xB498,21,P0442 - Evaporative Emission Control System Leak Detected (small leak),0xB499,0x20,1
+DTC 15,0xB498,22,P1456 - EVAP Control System,0xB499,0x40,0
+DTC 15,0xB498,23,P0456 - Evaporative Emission Control System Leak Detected (very small leak),0xB499,0x80,1
+DTC 15,0xB498,24,P0447 - Evaporative Emission Control System Vent Control Circuit Open,0xB498,0x01,1
+DTC 15,0xB498,25,P0441 - Evaporative Emission Control System Incorrect Purge Flow,0xB498,0x02,1
+DTC 15,0xB498,26,P0453 - Evaporative Emission Control System Pressure Sensor High Input,0xB498,0x04,1
+DTC 15,0xB498,27,P0452 - Evaporative Emission Control System Pressure Sensor Low Input,0xB498,0x08,1
+DTC 16,0xB49C,0,P0711 - Transmission Fluid Temperature Sensor Circuit Range/Performance,0xB49F,0x01,0
+DTC 16,0xB49C,1,P0717 - Input/Turbine Speed Sensor Circuit No Signal,0xB49F,0x02,0
+DTC 16,0xB49C,2,P0722 - Output Speed Sensor No Signal,0xB49F,0x04,0
+DTC 16,0xB49C,3,P0795 - Pressure Control Solenoid 'C',0xB49F,0x08,0
+DTC 16,0xB49C,4,P0775 - Pressure Control Solenoid 'B',0xB49F,0x10,0
+DTC 16,0xB49C,5,P0770 - Shift Solenoid E Malfunction,0xB49F,0x20,0
+DTC 16,0xB49C,6,P0765 - Shift Solenoid D Malfunction,0xB49F,0x40,0
+DTC 16,0xB49C,7,P0760 - Shift Solenoid C Malfunction,0xB49F,0x80,0
+DTC 16,0xB49C,12,P0153 - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1),0xB49E,0x10,1
+DTC 16,0xB49C,13,P0153 - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1),0xB49E,0x20,1
+DTC 16,0xB49C,14,P0133 - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1),0xB49E,0x40,1
+DTC 16,0xB49C,15,P0133 - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1),0xB49E,0x80,1
+DTC 16,0xB49C,16,P0052 - Heated O2 Sensor Heater Control Circuit High (Bank 2 Sensor 1),0xB49D,0x01,1
+DTC 16,0xB49C,17,P0051 - Heated O2 Sensor Heater Control Circuit Low (Bank 2 Sensor 1),0xB49D,0x02,1
+DTC 16,0xB49C,18,P0032 - Heated O2 Sensor Heater Control Circuit High (Bank 1 Sensor 1),0xB49D,0x04,1
+DTC 16,0xB49C,19,P0031 - Heated O2 Sensor Heater Control Circuit Low (Bank 1 Sensor 1),0xB49D,0x08,1
+DTC 16,0xB49C,20,P0153 - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1),0xB49D,0x10,0
+DTC 16,0xB49C,21,P0153 - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1),0xB49D,0x20,0
+DTC 16,0xB49C,22,P0133 - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1),0xB49D,0x40,0
+DTC 16,0xB49C,23,P0133 - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1),0xB49D,0x80,0
+DTC 16,0xB49C,28,P2118 - Throttle Control Motor,0xB49C,0x10,1
+DTC 16,0xB49C,30,P2103 - Throttle Control Motor Relay,0xB49C,0x40,1
+DTC 16,0xB49C,31,P2100 - Throttle Control Motor Relay,0xB49C,0x80,1
+DTC 17,0xB4A0,8,P1550 - Battery Current Sensor Circuit Range/Performance,0xB4A2,0x01,0
+DTC 17,0xB4A0,9,P1551 - Battery Current Sensor Circuit Low Input,0xB4A2,0x02,0
+DTC 17,0xB4A0,10,P1552 - Battery Current Sensor Circuit High Input,0xB4A2,0x04,0
+DTC 17,0xB4A0,11,P1553 - Battery Current Sensor Circuit Performance,0xB4A2,0x08,0
+DTC 17,0xB4A0,12,P1554 - Battery Current Sensor Circuit Performance,0xB4A2,0x10,0
+DTC 17,0xB4A0,16,P0841 - Transmission Fluid Pressure Sensor/Switch 'A' Circuit Range/Performance,0xB4A1,0x01,0
+DTC 17,0xB4A0,17,P0845 - Transmission Fluid Pressure Sensor/Switch 'B' Circuit,0xB4A1,0x02,0
+DTC 17,0xB4A0,18,P0840 - Transmission Fluid Pressure Sensor/Switch 'A' Circuit,0xB4A1,0x04,0
+DTC 17,0xB4A0,25,P0726 - Engine Speed Input Circuit Range/Performance,0xB4A0,0x02,0
+DTC 17,0xB4A0,26,P0780 - Shift Malfunction,0xB4A0,0x04,0
+DTC 17,0xB4A0,27,P0762 - Shift Solenoid C Stuck On,0xB4A0,0x08,0
+DTC 17,0xB4A0,28,P0736 - Reverse incorrect gear ratio,0xB4A0,0x10,0
+DTC 17,0xB4A0,29,P0735 - Gear 5 Incorrect ratio,0xB4A0,0x20,0
+DTC 17,0xB4A0,30,P0797 - Pressure Control Solenoid 'C' Stuck On,0xB4A0,0x40,0
+DTC 17,0xB4A0,31,P0882 - TCM Power Input Signal Low,0xB4A0,0x80,0

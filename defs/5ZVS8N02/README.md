@@ -10,7 +10,7 @@ a logger or a factory definition. The ROM image itself is not included.
 | dump SHA-1 | `f47be2beb69ecdd550085b282ea8607e5cbcdb97` |
 | firmware ID (at `0x30F4`) | `5ZVS8N02` |
 | CPU string in the FID block | `SH705821N` (the LOADER50 block at `0xE24` says `SH705521N`) |
-| vehicle | reported by the owner as a G35, 2003/04. The dump was not used to confirm it |
+| vehicle | ROM ID `1AC406` at `0x8FE6`: 2004 Infiniti G35, manual transmission |
 | secondary vector table | `0x1000` |
 | standard checksum | sum at `0x71F4`, xor at `0x71EC`, whole ROM. Verified |
 | alternate checksum | sum at `0x1400`, xor at `0x1404`, range `0x1408`-`0x30F3`. Verified |
@@ -49,7 +49,7 @@ This is **not** a fully defined ROM.
 
 * **Located:** 310 tables that go through the lookup library, plus entries known from the
   reference. No two located tables overlap and no axis decreases.
-* **Named:** the reference entries, the DTC flags and a few constants. 263 tables are still
+* **Named:** the reference entries, the DTC flags and enable bits, and a few constants. 263 tables are still
   unidentified. Where their input variable is known, their axes carry real units; their
   values stay raw.
 * **Not resolved:** 13 lookup calls whose pointers could not be recovered, and tables
@@ -80,6 +80,24 @@ itself. The code that adds it to MBT was not traced here.
 
 There is no single base fuel map in the reference. The related entries are the MAF table
 (`0xA1E8`), K-value (`0x6F24`), target AFR (`0x79FD`) and fuel compensation (`0x786D`).
+
+## NissanDefinitions (AC406)
+
+The owner's `NissanDefinitions` repo defines `AC406` as a child of `CE811`, with the same
+firmware ID and no overrides. Its addresses and scaling agree with every entry it shares
+with the XDF above. It adds:
+
+* **DTC enable bits** at `0xB460`-`0xB4A3`, listed in `dtc_enable.csv` and as switches in the
+  XDF. The code reads these bytes, and the set bits of the first two words match the named
+  codes. Other names were not checked one by one.
+* **`Flags 1`** at `0x6A0D`, bits unnamed.
+
+Two things in it were not taken over:
+
+* `DTC 18` at `0xB4A4` is not a DTC word in this ROM: it is the RPM axis of the trustful
+  torque conversion map (`0xB260`).
+* `CE806.xml` (same firmware ID) swaps the names "Misfire Diagnosis Basic Map" and "Map A"
+  relative to `CE811.xml`. The `CE811` naming is used here.
 
 ## Lookup library
 
