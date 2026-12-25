@@ -22,7 +22,7 @@ Fix the checksums after any edit (`cli_utils/nisckfix2`, or your flashing tool).
 
 | file | contents |
 |---|---|
-| `5ZVS8N02.xdf` | TunerPro definition: 310 tables, DTC flag words, 4 constants |
+| `5ZVS8N02.xdf` | TunerPro definition: reference entries, the other located tables, DTC flag words, constants |
 | `tables.csv` | each table: address, size, axes, inputs, lookup routine, call sites |
 | `dtc.csv` | 243 trouble codes and the calibration flag word for each |
 | `scalars.csv` | constants and array bases that code reads directly, with the reading functions |
@@ -30,44 +30,56 @@ Fix the checksums after any edit (`cli_utils/nisckfix2`, or your flashing tool).
 | `diag_ram_lists.csv` | RAM pointer lists at `0x4CB0` (probably diagnostic live data; index meaning unknown) |
 | `ApplyDefs.java` | Ghidra script that applies the names above |
 
+## Reference definition
+
+Names, units and scaling for 76 entries come from a definition of a sibling ROM, the 2004
+350Z `CE811` XDF (definitions by Pytrex), supplied by the owner. Its long descriptions are
+not copied here. Checks against this ROM:
+
+* every table it shares with the static analysis has the same address, dimensions and axes;
+* its knock-window cells match bit 7 of this ROM's ignition maps, 121 of 121 in each map;
+* its scaling gives plausible values (rev limit 6600 rpm, target idle 650-1250 rpm,
+  stoichiometric target 14.7).
+
+That is strong evidence of a shared layout, not proof that every meaning carries over.
+
 ## How far this goes
 
 This is **not** a fully defined ROM.
 
-* **Located:** tables that go through the lookup library. Their address, size, element width
-  and axes come from the code. Over the 310 tables no two overlap and no axis decreases.
-* **Named:** only a handful. 306 tables are listed as unidentified, with their size and
-  input variables. Table values are raw, with no unit scaling.
-* **Coverage:** about 90% of the non-zero bytes in `0x6300`-`0xC6CF` belong to a table,
-  an axis, a directly read constant or the DTC structures. Accounted for is not the same
-  as understood: most constants have an address and readers, but no meaning.
-* **Not resolved:** 13 lookup calls whose pointers could not be recovered, tables reached
-  by indexed access only (the array bases in `scalars.csv`), and the block at `0x8E88`.
+* **Located:** 310 tables that go through the lookup library, plus entries known from the
+  reference. No two located tables overlap and no axis decreases.
+* **Named:** the reference entries, the DTC flags and a few constants. 263 tables are still
+  unidentified. Where their input variable is known, their axes carry real units; their
+  values stay raw.
+* **Not resolved:** 13 lookup calls whose pointers could not be recovered, and tables
+  reached by indexed access only (the array bases in `scalars.csv`).
 
 ## Confidence levels
 
-* `confirmed`: fixed by a public standard or by the code structure. RAM names taken from the
-  OBD-II mode 01 handler (`0x1954C`) are of this kind, as are the DTC table and the MAF
-  transfer table at `0xA1E8` (64 points over MAF sensor voltage).
+* `confirmed`: fixed by a public standard or by the code structure, such as the RAM names
+  from the OBD-II mode 01 handler (`0x1954C`) and the DTC table.
+* `ce811`: taken from the reference definition at the same address.
 * `inferred`: reasoned from shape and use. Treat as a hypothesis.
 * `unknown`: located only.
 
-## Ignition maps (inferred)
+## Ignition maps
 
-| address | role |
+| address | name (CE811) |
 |---|---|
-| `0x730D` | main map, 16x16 |
-| `0x740D` | alternate, byte-identical to `0x730D` |
-| `0x750D` | retarded map (177 of 256 cells differ from `0x730D`), likely low octane |
+| `0x730D` | cold |
+| `0x740D` | high octane (identical to `0x730D` in this ROM) |
+| `0x750D` | high detonation |
 
-Rows are load (`0xFFFF85A6`, axis `0x92FE`), columns are engine speed (`0xFFFF846A`,
-axis `0x92EE`). Bit 7 of each cell is a flag, probably knock control enable.
+Rows are engine speed (axis `0x92FE`, rpm = x*50), columns are cylinder filling
+(axis `0x92EE`, % = x*0.78125). Degrees = `(raw & 0x7F) - 64`, and bit 7 is the knock
+window flag. The value is a trim applied to a calculated MBT advance, not the advance
+itself. The code that adds it to MBT was not traced here.
 
-**Why this is not confirmed:** the raw cells (43-71) are too high to be degrees BTDC, and
-the path from the looked-up value to the final advance (`0xFFFF1D4A`) was not traced.
-Do not tune from these until you have logged advance against the cell in use.
+## Fuelling
 
-Main fuel maps have not been identified.
+There is no single base fuel map in the reference. The related entries are the MAF table
+(`0xA1E8`), K-value (`0x6F24`), target AFR (`0x79FD`) and fuel compensation (`0x786D`).
 
 ## Lookup library
 

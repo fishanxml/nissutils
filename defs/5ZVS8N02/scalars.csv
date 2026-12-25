@@ -1,4 +1,54 @@
 address,kind,bits,value,name,read_by_functions
+0x062C8,scalar,8,2,,29A20
+0x062C9,scalar,8,254,,29A20
+0x062CA,scalar,8,50,Ignition advance upper clamp,2BC62
+0x062CB,scalar,8,251,,2848C
+0x062CC,scalar,8,249,ret limit,2BC62
+0x062CD,scalar,8,0,,24D16
+0x062CE,scalar,8,0,,24D16
+0x062CF,scalar,8,250,,24ECE
+0x062D0,scalar,8,24,,5BFB0 5C210
+0x062D1,scalar,8,20,,2BC62
+0x062D2,scalar,8,0,,2BC62
+0x062D3,scalar,8,0,,21F34 223E4
+0x062D4,scalar,8,64,,38258
+0x062D5,scalar,8,127,,1EEBE
+0x062D6,scalar,8,4,,8876A
+0x062D7,scalar,8,0,,88656
+0x062D8,scalar,8,0,,88656
+0x062D9,scalar,8,1,,88656
+0x062DA,scalar,8,2,,88656
+0x062DB,scalar,8,0,,88656
+0x062DC,scalar,8,1,,88656
+0x062DD,scalar,8,1,,88656
+0x062DE,scalar,8,2,,88656
+0x062DF,scalar,8,255,,88656
+0x062E0,scalar,8,255,,88656
+0x062E1,scalar,8,0,,88656
+0x062E2,scalar,8,1,,88656
+0x062E3,scalar,8,0,,88656
+0x062E4,scalar,8,1,,88656
+0x062E5,scalar,8,1,,8876A
+0x062E6,scalar,8,1,,8876A
+0x062E7,scalar,8,3,,8876A
+0x062E8,scalar,8,249,ATRET Limit,433EC 43B6C
+0x062ED,scalar,8,10,,4284C
+0x062EE,scalar,8,0,,4284C
+0x062EF,scalar,8,254,,38258
+0x062F0,scalar,8,0,,6E2B2
+0x062F1,scalar,8,0,,2654C
+0x062F2,scalar,8,88,,2A416
+0x062F3,scalar,8,57,,2A416
+0x062F4,scalar,8,200,,2A416
+0x062F5,scalar,8,16,,38D1A
+0x062F6,scalar,8,0,,27088
+0x062F8,scalar,8,32,,26B34
+0x062F9,scalar,8,40,,26B34
+0x062FA,scalar,8,60,,22904
+0x062FB,scalar,8,56,,22904
+0x062FC,scalar,8,60,,22904
+0x062FE,scalar,8,0,,22904
+0x062FF,scalar,8,0,,22904
 0x06300,scalar,8,0,,22904
 0x06301,scalar,8,20,,24D16
 0x06304,scalar,8,68,,22904
@@ -405,7 +455,7 @@ address,kind,bits,value,name,read_by_functions
 0x0652A,scalar,8,52,,22904
 0x0652B,scalar,8,16,,6BD44 6C5DC 6D05E
 0x0652C,scalar,8,238,,476C8
-0x0652D,scalar,8,92,,32604
+0x0652D,scalar,8,92,Fuel Injector Latency Adder,32604
 0x0652F,scalar,8,0,,6E2B2
 0x06530,scalar,8,7,,6C5DC 6D05E
 0x06531,scalar,8,14,,367AA
@@ -810,7 +860,7 @@ address,kind,bits,value,name,read_by_functions
 0x0673D,scalar,8,38,,58CD2
 0x0673E,scalar,8,128,,2A7C6
 0x0673F,scalar,8,128,,2A7C6
-0x06740,scalar,8,39,,315AA
+0x06740,scalar,8,39,Closed Loop to Open Loop Delay,315AA
 0x06741,scalar,8,0,,315AA
 0x06742,scalar,8,0,,2A7C6
 0x06743,scalar,8,0,,2A7C6
@@ -1187,7 +1237,7 @@ address,kind,bits,value,name,read_by_functions
 0x0691B,scalar,8,23,,257D4 2595A
 0x0691C,scalar,8,16,,257D4 2595A
 0x0691D,scalar,8,20,,257D4 2595A
-0x0691F,scalar,8,180,,1E9AC
+0x0691F,scalar,8,180,MAF Factor,1E9AC
 0x06920,scalar,8,148,,3550E
 0x06921,scalar,8,142,,3550E
 0x06922,scalar,8,70,,3550E
@@ -1269,7 +1319,7 @@ address,kind,bits,value,name,read_by_functions
 0x06977,scalar,8,0,,274D4
 0x06978,scalar,8,150,,274D4
 0x06979,scalar,8,0,,274D4
-0x0697A,scalar,8,150,,274D4
+0x0697A,scalar,8,150,Radiator Fan Switch Point,274D4
 0x0697C,scalar,8,0,,34454
 0x06980,scalar,8,109,,33724 337FC
 0x06981,scalar,8,123,,33724
@@ -1310,7 +1360,7 @@ address,kind,bits,value,name,read_by_functions
 0x069AF,scalar,8,13,,5A830
 0x069B0,scalar,8,248,,522D8
 0x069B1,scalar,8,8,,522D8
-0x069B3,scalar,8,88,,121BC
+0x069B3,scalar,8,88,Long Term Fuel Trim Limits,121BC
 0x069B4,scalar,8,112,,121BC
 0x069B6,scalar,8,120,,476C8
 0x069B7,scalar,8,0,,44BA8
@@ -1571,7 +1621,7 @@ address,kind,bits,value,name,read_by_functions
 0x06B3B,scalar,8,0,,7F28E 7F59A 7F87A
 0x06B3C,scalar,8,3,,33724 34454
 0x06B3D,scalar,8,10,,1EEBE
-0x06B40,scalar,8,47,,32604
+0x06B40,scalar,8,47,Fuel Injector Latency at 14V,32604
 0x06B45,scalar,8,10,,81C6C 8244E 82968 82A06
 0x06B46,scalar,8,4,,121BC 7E542 7E5EC
 0x06B48,scalar,8,60,,57204 57F2A 5834E
@@ -1664,8 +1714,8 @@ address,kind,bits,value,name,read_by_functions
 0x06BB0,scalar,8,128,,7E5EC
 0x06BB1,scalar,8,169,,70928
 0x06BB2,scalar,8,0,,70824
-0x06BB3,scalar,8,110,,2C0A4 83FBA
-0x06BB4,scalar,8,106,,2B67A 2C0A4 83FBA
+0x06BB3,scalar,8,110,Coolant threshold for cold/hot ignition map (1),2C0A4 83FBA
+0x06BB4,scalar,8,106,Coolant threshold for cold/hot ignition map (2),2B67A 2C0A4 83FBA
 0x06BB5,scalar,8,100,,8244E
 0x06BB6,scalar,8,24,,8228E
 0x06BB7,scalar,8,24,,8228E
@@ -1736,7 +1786,7 @@ address,kind,bits,value,name,read_by_functions
 0x06C15,scalar,8,17,,4F0D8
 0x06C16,scalar,8,255,,4EF9C
 0x06C17,scalar,8,2,,58CD2
-0x06C18,scalar,8,130,,2CD7E
+0x06C18,scalar,8,130,Speed Limiter (Fuel Cut),2CD7E
 0x06C19,scalar,8,0,,41F70
 0x06C1A,scalar,8,4,,3D35A
 0x06C1B,scalar,8,32,,70C1C 70E58
@@ -1747,7 +1797,7 @@ address,kind,bits,value,name,read_by_functions
 0x06C21,scalar,8,0,,2AF44
 0x06C22,scalar,8,255,,2AF44
 0x06C23,scalar,8,57,,51314
-0x06C24,scalar,8,130,,2CD7E
+0x06C24,scalar,8,130,Speed Limiter (Fuel Restore),2CD7E
 0x06C25,scalar,8,25,,4F1F8
 0x06C28,scalar,8,8,,8CEF2
 0x06C29,scalar,8,16,,20394 2047E
@@ -1939,7 +1989,7 @@ address,kind,bits,value,name,read_by_functions
 0x06DB8,scalar,16,160,,3E7AA
 0x06DBC,scalar,16,545,,43B6C
 0x06DBE,scalar,16,45150,,8876A
-0x06DC0,scalar,16,182,,73A84
+0x06DC0,scalar,16,182,APO Threshold (Brake),73A84
 0x06DC2,scalar,16,2100,,476C8
 0x06DC4,scalar,16,600,,476C8
 0x06DC8,scalar,16,300,,38D1A 39954
@@ -2083,7 +2133,7 @@ address,kind,bits,value,name,read_by_functions
 0x06F1A,scalar,16,300,,536BA
 0x06F1C,scalar,16,90,,4C908 4FFC2
 0x06F22,scalar,16,65535,,119BC 291A2
-0x06F24,scalar,16,27592,,1E9AC 40310
+0x06F24,scalar,16,27592,K-Value,1E9AC 40310
 0x06F26,scalar,16,21639,,2AA04
 0x06F2A,scalar,16,3,,536BA
 0x06F2C,scalar,16,598,,534B4
@@ -2131,7 +2181,7 @@ address,kind,bits,value,name,read_by_functions
 0x06F94,scalar,16,10834,,2FF74
 0x06F98,scalar,16,216,,890DA
 0x06FA6,scalar,16,254,,24ECE
-0x06FA8,scalar,16,528,,2CE0A
+0x06FA8,scalar,16,528,Rev Limit (Fuel Cut - 3D),2CE0A
 0x06FAC,scalar,16,512,,2CE0A
 0x06FB4,scalar,16,1024,,657A6
 0x06FB6,scalar,16,1024,,657A6
@@ -2186,7 +2236,7 @@ address,kind,bits,value,name,read_by_functions
 0x07030,scalar,16,200,,52BBC
 0x07032,scalar,16,800,,52BBC
 0x07034,scalar,16,1500,,52BBC
-0x07036,scalar,16,65535,,52BBC
+0x07036,scalar,16,65535,Throttle Rev Limiter,52BBC
 0x07038,scalar,16,120,,400D6
 0x0703A,scalar,16,300,,5DB4C
 0x0703C,scalar,16,332,,521FC
@@ -2205,7 +2255,7 @@ address,kind,bits,value,name,read_by_functions
 0x07058,scalar,16,65535,,2606C
 0x0705A,scalar,16,0,,2606C
 0x0705C,scalar,16,30000,,119BC 52AE6
-0x0705E,scalar,16,2500,,52AE6
+0x0705E,scalar,16,2500,Speed Limiter,52AE6
 0x07060,scalar,16,50,,52AE6
 0x07062,scalar,16,0,,4E7B2
 0x07064,scalar,16,0,,4E7B2
@@ -2217,20 +2267,20 @@ address,kind,bits,value,name,read_by_functions
 0x07070,scalar,16,10611,,8A9D4 8BF34
 0x07072,scalar,16,150,,301B4
 0x07074,scalar,16,400,,4F43A
-0x0707C,scalar,16,246,,2C6D4 30BC8 31F6C 476C8
+0x0707C,scalar,16,246,Minimum Injector Pulse Width,2C6D4 30BC8 31F6C 476C8
 0x07082,scalar,16,7000,,3F8D6
 0x07084,scalar,16,200,,3939A 39954
 0x07088,scalar,16,30,,119BC 73A84
 0x0708C,scalar,16,0,,119BC 42E08
 0x0709A,scalar,16,100,,7D54E
 0x070A6,scalar,16,132,,3F8D6
-0x070A8,scalar,16,39665,,1E9AC 44594 4476E 50594 506B8
+0x070A8,scalar,16,39665,Cylinder Filling Up Efficiency Scaler,1E9AC 44594 4476E 50594 506B8
 0x070AC,scalar,16,11468,,3550E
 0x070AE,scalar,16,16384,,3550E
 0x070B0,scalar,16,20480,,3550E
 0x070B2,scalar,16,30165,,2ED2C
 0x070B4,scalar,16,350,,79D72
-0x070B8,scalar,16,4912,,121BC
+0x070B8,scalar,16,4912,Idle BFS Limits,121BC
 0x070BA,scalar,16,6128,,121BC
 0x070BC,scalar,16,8192,,61BAE
 0x070BE,scalar,16,964,,717B4 7187A
@@ -2252,7 +2302,7 @@ address,kind,bits,value,name,read_by_functions
 0x070EA,scalar,16,469,,587AE
 0x070EC,scalar,16,313,,587AE
 0x070EE,scalar,16,80,,1E27A
-0x070F0,scalar,16,197,,121BC
+0x070F0,scalar,16,197,MAF Idle Voltage Limits,121BC
 0x070F2,scalar,16,228,,121BC
 0x070F4,scalar,16,126,,34E06
 0x070F6,scalar,16,65535,,7B2AA

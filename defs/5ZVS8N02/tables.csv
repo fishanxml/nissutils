@@ -6,65 +6,65 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x04150,2D 8pt u16 @04150 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,4D1F6
 0x04704,2D 8pt u8 @04704 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,715F2
 0x0470C,2D 8pt u8 @0470C (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,719A6
-0x0730D,Ignition map A - high octane (16x16),Ignition,inferred,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,load_ign_map/?,0x5814,2C188 2C202 2C3EA
-0x0740D,Ignition map A alternate - identical copy (16x16),Ignition,inferred,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,load_ign_map/?,0x5814,286AC 2C114 2C14E 2C1AC 2C224 2C33C 2C37C
-0x0750D,Ignition map B - low octane / retarded (16x16),Ignition,inferred,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,load_ign_map/?,0x5814,286C0 2C114 2C14E 2C1AC 2C224 2C33C 2C37C
-0x0760D,"3D 8x8 u8 @0760D (ram_859F , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0919C,0x0906F,32 48 64 80 96 112 116 128,16 32 48 64 80 96 112 128,ram_859F/?,0x573C,41EE6
+0x0730D,Cold Ignition Timing Map (16x16),Ignition Timing,ce811,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,engine_speed_12p5/?,0x5814,2C188 2C202 2C3EA
+0x0740D,High Octane Ignition Timing Map (16x16),Ignition Timing,ce811,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,engine_speed_12p5/?,0x5814,286AC 2C114 2C14E 2C1AC 2C224 2C33C 2C37C
+0x0750D,High Detonation Ignition Timing Map (16x16),Ignition Timing,ce811,16,16,8,0,1,0x092FE,0x092EE,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,engine_speed_12p5/?,0x5814,286C0 2C114 2C14E 2C1AC 2C224 2C33C 2C37C
+0x0760D,"3D 8x8 u8 @0760D (engine_speed_25 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0919C,0x0906F,32 48 64 80 96 112 116 128,16 32 48 64 80 96 112 128,engine_speed_25/?,0x573C,41EE6
 0x0764D,"3D 4x4 u8 @0764D (engine_speed , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x08FD3,0x08FD7,64 96 224 352,64 128 192 202,engine_speed/?,0x5704,1F014
-0x0768D,"3D 4x4 u8 @0768D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09033,0x0902F,8 56 88 120,16 32 64 112,ram_859C/?,0x568C,29C86
-0x0769D,"3D 4x4 u8 @0769D (engine_speed , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09033,0x0902F,32 224 352 480,16 32 64 112,engine_speed/?,0x5704,1F25C
-0x076AD,"3D 8x8 u8 @076AD (engine_speed , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0901F,0x09027,64 96 160 224 320 384 448 512,0 32 64 96 128 160 192 224,engine_speed/?,0x5770,1F118
-0x076ED,"3D 8x8 u8 @076ED (engine_speed , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0901F,0x09027,64 96 160 224 320 384 448 512,0 32 64 96 128 160 192 224,engine_speed/?,0x5770,1F118
-0x0772D,"3D 8x8 u8 @0772D (ram_8489 , ram_84EE)",Unidentified 3D,unknown,8,8,8,0,0,uniform,uniform,0 32 64 96 128 160 192 224,0 32 64 96 128 160 192 224,ram_8489/ram_84EE,0x5608,2F542
-0x0776D,"3D 8x8 u8 @0776D (ram_859C , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09E1A,0x09E22,20 24 32 40 56 72 88 112,110 120 130 135 140 145 150 155,ram_859C/?,0x573C,84532
-0x077AD,"3D 8x8 u8 @077AD (ram_859C , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09E1A,0x09E22,20 24 32 40 56 72 88 112,110 120 130 135 140 145 150 155,ram_859C/?,0x573C,84532
-0x0782D,"3D 8x8 u8 @0782D (ram_859F , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0919C,0x0906F,32 48 64 80 96 112 116 128,16 32 48 64 80 96 112 128,ram_859F/?,0x573C,5035A
-0x0786D,"3D 16x16 u8 @0786D (engine_speed , ?)",Unidentified 3D,unknown,16,16,8,0,0,0x091AC,0x09208,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,16 32 48 64 80 96 112 128 144 160 176 192 208 224 240 255,engine_speed/?,0x57DC,11EF6 1F244
-0x0796D,"3D 4x4 u8 @0796D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x091BC,0x0909F,16 24 48 72,51 102 154 205,ram_859C/?,0x568C,30DDA
-0x0797D,"3D 8x8 u8 @0797D (ram_8489 , ram_84EE)",Unidentified 3D,unknown,8,8,8,0,0,uniform,uniform,0 32 64 96 128 160 192 224,0 32 64 96 128 160 192 224,ram_8489/ram_84EE,0x5608,2F3D8
-0x079FD,"3D 8x8 u8 @079FD (load_ign_map , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x091A4,0x09037,64 192 224 320 352 416 480 512,40 56 72 80 88 96 104 112,load_ign_map/?,0x5770,3160E
-0x07A3D,"3D 4x4 u8 @07A3D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DF2,0x09DF6,0 44 70 80,0 23 40 45,ram_859C/?,0x56C0,82816
-0x07A4D,"3D 4x4 u8 @07A4D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DF2,0x09DF6,0 44 70 80,0 23 40 45,ram_859C/?,0x56C0,827D4
-0x07A5D,"3D 4x4 u8 @07A5D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DBE,0x09DBA,0 0 0 0,0 0 0 0,ram_859C/?,0x568C,83F68
-0x07A6D,"3D 4x4 u8 @07A6D (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x091BC,0x0909F,16 24 48 72,51 102 154 205,ram_859C/?,0x568C,2FA40
-0x07A7D,"3D 8x8 u8 @07A7D (ram_859C , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09B7E,0x09B86,16 24 32 40 48 56 64 72,14 24 32 40 48 56 64 80,ram_859C/?,0x573C,7023E
-0x07ABD,"3D 8x8 u8 @07ABD (ram_859C , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09B7E,0x09B86,16 24 32 40 48 56 64 72,14 24 32 40 48 56 64 80,ram_859C/?,0x573C,7026C
-0x07B3D,"3D 16x16 u8 @07B3D (ram_859C , ?)",Unidentified 3D,unknown,16,16,8,0,0,0x09D92,0x09D82,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,ram_859C/?,0x57A8,83F48
-0x07C3D,"3D 8x8 u8 @07C3D (ram_859C , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09D5E,0x09D4E,24 32 40 56 64 72 80 112,16 32 48 64 80 96 112 128,ram_859C/?,0x573C,83F2C
-0x07CCD,"3D 4x4 u8 @07CCD (ram_859C , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x093BA,0x093B6,48 54 68 120,0 1 2 3,ram_859C/?,0x568C,43C96
-0x07CED,"3D 16x16 u8 @07CED (ram_859C , ?)",Unidentified 3D,unknown,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,ram_859C/?,0x58F0,59210
-0x07DED,"3D 16x16 u8 @07DED (ram_859C , ?)",Unidentified 3D,unknown,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,ram_859C/?,0x58F0,5924E
-0x07EED,"3D 16x16 u8 @07EED (ram_859C , ?)",Unidentified 3D,unknown,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,ram_859C/?,0x58F0,591D2
-0x08088,"3D 8x8 u16 @08088 (? , ?)",Unidentified 3D,unknown,8,8,16,0,0,0x0A168,0x0A188,48 96 128 160 192 224 256 288,6144 8192 10240 12288 14336 16384 23552 30720,?/?,0x584C,3F392
-0x08108,"3D 8x8 u16 @08108 (? , ?)",Unidentified 3D,unknown,8,8,16,0,0,0x0A168,0x0A188,48 96 128 160 192 224 256 288,6144 8192 10240 12288 14336 16384 23552 30720,?/?,0x584C,3F3F2
+0x0768D,MBT Flame Speed Map,Ignition Timing,ce811,4,4,8,0,0,0x09033,0x0902F,8 56 88 120,16 32 64 112,engine_speed_50/?,0x568C,29C86
+0x0769D,Cylinder Fresh Air Rate Map,Ignition Timing,ce811,4,4,8,0,0,0x09033,0x0902F,32 224 352 480,16 32 64 112,engine_speed/?,0x5704,1F25C
+0x076AD,Acceleration Fuel Compensation Map,Fuel Delivery,ce811,8,8,8,0,0,0x0901F,0x09027,64 96 160 224 320 384 448 512,0 32 64 96 128 160 192 224,engine_speed/?,0x5770,1F118
+0x076ED,Deceleration Fuel Compensation Map,Fuel Delivery,ce811,8,8,8,0,0,0x0901F,0x09027,64 96 160 224 320 384 448 512,0 32 64 96 128 160 192 224,engine_speed/?,0x5770,1F118
+0x0772D,"3D 8x8 u8 @0772D (coolant_temp_index , ram_84EE)",Unidentified 3D,unknown,8,8,8,0,0,uniform,uniform,0 32 64 96 128 160 192 224,0 32 64 96 128 160 192 224,coolant_temp_index/ram_84EE,0x5608,2F542
+0x0776D,"3D 8x8 u8 @0776D (engine_speed_50 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09E1A,0x09E22,20 24 32 40 56 72 88 112,110 120 130 135 140 145 150 155,engine_speed_50/?,0x573C,84532
+0x077AD,"3D 8x8 u8 @077AD (engine_speed_50 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09E1A,0x09E22,20 24 32 40 56 72 88 112,110 120 130 135 140 145 150 155,engine_speed_50/?,0x573C,84532
+0x0782D,"3D 8x8 u8 @0782D (engine_speed_25 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x0919C,0x0906F,32 48 64 80 96 112 116 128,16 32 48 64 80 96 112 128,engine_speed_25/?,0x573C,5035A
+0x0786D,Fuel Compensation Map (16x16),Fuel Delivery,ce811,16,16,8,0,0,0x091AC,0x09208,32 64 96 128 160 192 224 256 288 320 352 384 416 448 480 512,16 32 48 64 80 96 112 128 144 160 176 192 208 224 240 255,engine_speed/?,0x57DC,11EF6 1F244
+0x0796D,"3D 4x4 u8 @0796D (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x091BC,0x0909F,16 24 48 72,51 102 154 205,engine_speed_50/?,0x568C,30DDA
+0x0797D,"3D 8x8 u8 @0797D (coolant_temp_index , ram_84EE)",Unidentified 3D,unknown,8,8,8,0,0,uniform,uniform,0 32 64 96 128 160 192 224,0 32 64 96 128 160 192 224,coolant_temp_index/ram_84EE,0x5608,2F3D8
+0x079FD,Target AFR Map (8x8),Fuel Delivery,ce811,8,8,8,0,0,0x091A4,0x09037,64 192 224 320 352 416 480 512,40 56 72 80 88 96 104 112,engine_speed_12p5/?,0x5770,3160E
+0x07A3D,"3D 4x4 u8 @07A3D (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DF2,0x09DF6,0 44 70 80,0 23 40 45,engine_speed_50/?,0x56C0,82816
+0x07A4D,"3D 4x4 u8 @07A4D (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DF2,0x09DF6,0 44 70 80,0 23 40 45,engine_speed_50/?,0x56C0,827D4
+0x07A5D,"3D 4x4 u8 @07A5D (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x09DBE,0x09DBA,0 0 0 0,0 0 0 0,engine_speed_50/?,0x568C,83F68
+0x07A6D,"3D 4x4 u8 @07A6D (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x091BC,0x0909F,16 24 48 72,51 102 154 205,engine_speed_50/?,0x568C,2FA40
+0x07A7D,"3D 8x8 u8 @07A7D (engine_speed_50 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09B7E,0x09B86,16 24 32 40 48 56 64 72,14 24 32 40 48 56 64 80,engine_speed_50/?,0x573C,7023E
+0x07ABD,"3D 8x8 u8 @07ABD (engine_speed_50 , ?)",Unidentified 3D,unknown,8,8,8,0,0,0x09B7E,0x09B86,16 24 32 40 48 56 64 72,14 24 32 40 48 56 64 80,engine_speed_50/?,0x573C,7026C
+0x07B3D,Intake Cam Timing Map (16x16),Variable Valve Timing,ce811,16,16,8,0,0,0x09D92,0x09D82,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,engine_speed_50/?,0x57A8,83F48
+0x07C3D,Cold Intake Cam Timing Map (8x8),Variable Valve Timing,ce811,8,8,8,0,0,0x09D5E,0x09D4E,24 32 40 56 64 72 80 112,16 32 48 64 80 96 112 128,engine_speed_50/?,0x573C,83F2C
+0x07CCD,"3D 4x4 u8 @07CCD (engine_speed_50 , ?)",Unidentified 3D,unknown,4,4,8,0,0,0x093BA,0x093B6,48 54 68 120,0 1 2 3,engine_speed_50/?,0x568C,43C96
+0x07CED,Misfire Diagnosis Basic Map,Ignition Timing,ce811,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,engine_speed_50/?,0x58F0,59210
+0x07DED,Misfire Diagnosis Map B,Ignition Timing,ce811,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,engine_speed_50/?,0x58F0,5924E
+0x07EED,Misfire Diagnosis Map A,Ignition Timing,ce811,16,16,8,0,0,0x090A3,0x090C3,12 16 20 24 32 40 48 56 64 72 80 88 96 104 112 120,8 16 20 24 28 32 36 40 44 48 56 64 80 96 112 136,engine_speed_50/?,0x58F0,591D2
+0x08088,AFR Correction Map (Bank 1),Diagnostics,ce811,8,8,16,0,0,0x0A168,0x0A188,48 96 128 160 192 224 256 288,6144 8192 10240 12288 14336 16384 23552 30720,?/?,0x584C,3F392
+0x08108,AFR Correction Map (Bank 2),Diagnostics,ce811,8,8,16,0,0,0x0A168,0x0A188,48 96 128 160 192 224 256 288,6144 8192 10240 12288 14336 16384 23552 30720,?/?,0x584C,3F3F2
 0x08308,"3D 16x16 u16 @08308 (ram_1008 , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0A128,0x0A148,0 9 18 36 55 73 91 136 182 227 273 364 455 545 636 727,80 100 150 200 240 280 320 360 400 500 600 700 800 1000 1400 2000,ram_1008/?,0x5880,5301C
 0x08508,"3D 16x16 u16 @08508 (ram_1008 , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0A128,0x0A148,0 9 18 36 55 73 91 136 182 227 273 364 455 545 636 727,80 100 150 200 240 280 320 360 400 500 600 700 800 1000 1400 2000,ram_1008/?,0x5880,53036
-0x08708,"3D 16x16 u16 @08708 (ram_15CC , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x091C8,0x0A1C8,0 96 128 192 256 384 512 640 768 896 1024 1152 1280 1408 1664 1920,0 2048 4096 8192 12288 16384 24576 32768 40960 49152 55296 57344 59392 61440 63488 65535,ram_15CC/?; ram_85A2/?,0x58B4,4D7EC 5112C 52842 5293A 52CA8 5413C
+0x08708,QH0/ Torque Conversion Map,Electronic Throttle Control,ce811,16,16,16,0,0,0x091C8,0x0A1C8,0 96 128 192 256 384 512 640 768 896 1024 1152 1280 1408 1664 1920,0 2048 4096 8192 12288 16384 24576 32768 40960 49152 55296 57344 59392 61440 63488 65535,engine_speed_3p125_a/?; ram_85A2/?,0x58B4,4D7EC 5112C 52842 5293A 52CA8 5413C
 0x08908,"3D 16x16 u16 @08908 (? , ram_96E4)",Unidentified 3D,unknown,16,16,16,0,0,uniform,uniform,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/ram_96E4,0x5648,820A8
 0x08B08,"3D 8x8 u16 @08B08 (? , ?)",Unidentified 3D,unknown,8,8,16,0,0,0x09FCC,0x09FAC,0 328 655 1966 4588 9831 26216 65535,33 35 37 39 40 42 44 46,?/?,0x584C,4A002
 0x08B88,"3D 8x8 u16 @08B88 (ram_93C0 , ?)",Unidentified 3D,unknown,8,8,16,0,0,0x09FDC,0x09F9C,0 3481 6962 13924 20886 34810 46413 51055,8957 9366 9815 10309 10667 11253 11907 12642,ram_93C0/?,0x584C,4A17C
-0x08C08,"3D 8x8 u16 @08C08 (ram_1638 , ?)",Unidentified 3D,unknown,8,8,16,0,0,0x0A4CC,0x0A4BC,1151 1174 1467 1497 2001 2041 3101 3164,640 768 896 1024 1152 1280 1408 1664,ram_1638/?,0x584C,52870
-0x08C88,"3D 16x16 u16 @08C88 (? , ?)",Unidentified 3D,unknown,16,16,16,0,0,uniform,uniform,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5648,44602
-0x08F88,2D 16pt u8 @08F88 (ram_8489),Unidentified 2D,unknown,1,16,8,1,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5A00,2FD1C
+0x08C08,TTEPTD Torque Compensation Map,Electronic Throttle Control,ce811,8,8,16,0,0,0x0A4CC,0x0A4BC,1151 1174 1467 1497 2001 2041 3101 3164,640 768 896 1024 1152 1280 1408 1664,engine_speed_3p125_c/?,0x584C,52870
+0x08C88,Engine Torque Map,Transmission,ce811,16,16,16,0,0,uniform,uniform,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5648,44602
+0x08F88,2D 16pt u8 @08F88 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,1,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5A00,2FD1C
 0x08F98,2D 16pt u8 @08F98 (?),Unidentified 2D,unknown,1,16,8,0,0,,0x091E0,,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,?/?,0x5A6C,43464 43B12
 0x09151,2D 8pt u8 @09151 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,4F7C2
 0x091E0,2D 16pt u8 @091E0 (?),Unidentified 2D,unknown,1,16,8,0,0,,0x08F98,,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,?/?,0x5A6C,4343E 434E8 4350A 43AE8 443A0 443C8 446F6 4471C
-0x09286,2D 16pt u8 @09286 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,2A60A
+0x09286,2D 16pt u8 @09286 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,2A60A
 0x09296,2D 8pt u8 @09296 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2A5FC
-0x0929E,2D 16pt u8 @0929E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,2A618
-0x0930E,2D 8pt u8 @0930E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2A096
-0x09316,2D 8pt u8 @09316 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2A006
-0x0931E,2D 8pt u8 @0931E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2A020
-0x09326,2D 8pt u8 @09326 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2A074
+0x0929E,2D 16pt u8 @0929E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2A618
+0x0930E,Drive Idle Ignition Timing Addition Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A096
+0x09316,Neutral Idle Ignition Timing Addition Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A006
+0x0931E,2D 8pt u8 @0931E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A020
+0x09326,2D 8pt u8 @09326 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A074
 0x0932E,2D 16pt u8 @0932E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,320DA
 0x0933E,2D 8pt u8 @0933E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x0903F,,0 4 7 17 18 19 20 22,?/?,0x5A44,4906C
 0x09356,2D 8pt u8 @09356 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,542C6
-0x093A6,2D 8pt u8 @093A6 (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859E,0x593C,11716 11728 6CCA4 6DA58
-0x093AE,2D 8pt u8 @093AE (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2AB18
+0x093A6,2D 8pt u8 @093A6 (engine_speed_12p5_byte),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_12p5_byte,0x593C,11716 11728 6CCA4 6DA58
+0x093AE,Cranking Ignition Timing Table,Engine Start Performance,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2AB18
 0x093BE,2D 8pt u8 @093BE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,43DFC
 0x093CE,2D 16pt u8 @093CE (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,266E4 266F8
-0x093DE,2D 8pt u8 @093DE (rpm_byte_ign_map),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/rpm_byte_ign_map,0x593C,29BC2
-0x093E6,2D 16pt u8 @093E6 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,30E38
+0x093DE,2D 8pt u8 @093DE (cyl_filling_pct),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/cyl_filling_pct,0x593C,29BC2
+0x093E6,2D 16pt u8 @093E6 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,30E38
 0x093F6,2D 8pt u8 @093F6 (ram_848A),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_848A,0x593C,59780
 0x093FE,2D 4pt u8 @093FE (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,20FD8
 0x09402,2D 8pt u8 @09402 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,4316C
@@ -72,26 +72,26 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x09446,2D 8pt u8 @09446 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2D208
 0x0944E,2D 8pt u8 @0944E (ram_1270),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_1270,0x593C,2ADCE
 0x09456,2D 8pt u8 @09456 (ram_1274),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_1274,0x593C,2ADE2
-0x0945E,2D 8pt u8 @0945E (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859F,0x593C,4210C
+0x0945E,2D 8pt u8 @0945E (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x593C,4210C
 0x09466,2D 8pt u8 @09466 (ram_1278),Unidentified 2D,unknown,1,8,8,0,0,,0x09A8E,,0 47 72 85 108 134 182 216,?/ram_1278,0x5A44,42520
 0x0946E,2D 16pt u8 @0946E (ram_1CE6),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_1CE6,0x5954,1D016
 0x0947E,2D 8pt u8 @0947E (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,470E0
-0x094B6,2D 16pt u8 @094B6 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,42AE4
+0x094B6,Fuel Cut Timing Retard Delay Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,42AE4
 0x094C6,2D 8pt u8 @094C6 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29C6A
 0x094CE,2D 8pt u8 @094CE (ram_855E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_855E,0x593C,1F468
-0x094D6,2D 8pt u8 @094D6 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,29BF6
-0x094DE,2D 8pt u8 @094DE (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,32592
-0x094F6,2D 16pt u8 @094F6 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,315C6
-0x09506,2D 8pt u8 @09506 (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859F,0x593C,2F940
+0x094D6,2D 8pt u8 @094D6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,29BF6
+0x094DE,2D 8pt u8 @094DE (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,32592
+0x094F6,2D 16pt u8 @094F6 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,315C6
+0x09506,2D 8pt u8 @09506 (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x593C,2F940
 0x0950E,2D 8pt u8 @0950E (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2F750
-0x0951E,2D 8pt u8 @0951E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489; ?/ram_8491,0x593C,12038 22934
-0x09526,2D 8pt u8 @09526 (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859E,0x593C,29FB4
-0x0952E,2D 8pt u8 @0952E (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859E,0x593C,29FB4
-0x09536,2D 8pt u8 @09536 (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859E,0x593C,29FB4
-0x0953E,2D 8pt u8 @0953E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2EC96
-0x09546,2D 8pt u8 @09546 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2EF3C
-0x0954E,2D 8pt u8 @0954E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2EC8C
-0x09556,2D 8pt u8 @09556 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2EC82
+0x0951E,2D 8pt u8 @0951E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index; ?/coolant_temp_index_2,0x593C,12038 22934
+0x09526,Cold Idle Ignition Timing Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_12p5_byte,0x593C,29FB4
+0x0952E,Idle Ignition Timing Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_12p5_byte,0x593C,29FB4
+0x09536,Lean Burn Idle Ignition Timing Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_12p5_byte,0x593C,29FB4
+0x0953E,2D 8pt u8 @0953E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2EC96
+0x09546,2D 8pt u8 @09546 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2EF3C
+0x0954E,2D 8pt u8 @0954E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2EC8C
+0x09556,2D 8pt u8 @09556 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2EC82
 0x09566,2D 8pt u8 @09566 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09DE2,,0 25 50 75 100 125 150 175,?/?,0x5A44,3EB00
 0x0959A,2D 16pt u8 @0959A (?),Unidentified 2D,unknown,1,16,8,0,0,,0x0A03C,,10752 11264 12288 14336 15360 16384 17408 18432 19456 20480 20992 21504 22528 23040 23552 24576,?/?,0x5B0C,66690
 0x095AA,2D 16pt u8 @095AA (?),Unidentified 2D,unknown,1,16,8,0,0,,0x0A05C,,0 8192 10240 12288 12800 13312 13824 14336 14848 15360 17408 19456 21504 22528 23552 51200,?/?,0x5B0C,66B60
@@ -100,40 +100,40 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x095E2,2D 8pt u8 @095E2 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09DEA,,0 50 100 150 200 250 253 255,?/?,0x5A44,3EB0E
 0x095EA,2D 16pt u8 @095EA (ram_84F7),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_84F7,0x5954,7B452
 0x095FA,2D 16pt u8 @095FA (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,21FBE 2245E 26B7C
-0x0960A,2D 8pt u8 @0960A (ram_8491),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8491,0x593C,11996
-0x09612,2D 8pt u8 @09612 (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859F,0x593C,324A2
-0x0961A,2D 8pt u8 @0961A (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859F,0x593C,324A2
+0x0960A,2D 8pt u8 @0960A (coolant_temp_index_2),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index_2,0x593C,11996
+0x09612,2D 8pt u8 @09612 (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x593C,324A2
+0x0961A,2D 8pt u8 @0961A (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x593C,324A2
 0x09622,2D 16pt u8 @09622 (ram_8488),Unidentified 2D,unknown,1,16,8,0,0,,0x09DC2,,10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160,?/ram_8488; ?/?,0x5A6C,3CBFE 5D4BC
-0x09632,2D 8pt u8 @09632 (ram_8491),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8491,0x593C,11912 1F432 1F478
+0x09632,2D 8pt u8 @09632 (coolant_temp_index_2),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index_2,0x593C,11912 1F432 1F478
 0x0963A,2D 8pt u8 @0963A (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09582,,0 64 80 112 160 192 208 240,?/?,0x5A44,26848
 0x09642,2D 8pt u8 @09642 (ram_848A),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_848A,0x593C,25C8E
 0x0964A,2D 8pt u8 @0964A (ram_848A),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_848A,0x593C,25C74
 0x09652,2D 8pt u8 @09652 (ram_84F3),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_84F3,0x593C,26882
-0x09662,2D 8pt u8 @09662 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2B472
-0x0966A,2D 8pt u8 @0966A (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2B482
-0x09672,2D 16pt u8 @09672 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31324 31340
-0x09682,2D 16pt u8 @09682 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,30E28
-0x09692,2D 16pt u8 @09692 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,30E44
+0x09662,K2Y Table (Deceleration Advance),Ignition Timing,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2B472
+0x0966A,K1 Table (Acceleration Retard),Ignition Timing,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2B482
+0x09672,2D 16pt u8 @09672 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31324 31340
+0x09682,2D 16pt u8 @09682 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,30E28
+0x09692,2D 16pt u8 @09692 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,30E44
 0x096A2,2D 8pt u8 @096A2 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,70498
-0x096AA,2D 8pt u8 @096AA (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x090EB,,20 24 32 40 56 72 88 112,?/ram_859C,0x5A44,84592
-0x096B2,2D 8pt u8 @096B2 (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x090EB,,20 24 32 40 56 72 88 112,?/ram_859C,0x5A44,84592
-0x096BE,2D 8pt u8 @096BE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,31056
-0x096C6,2D 8pt u8 @096C6 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2F570
+0x096AA,2D 8pt u8 @096AA (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x090EB,,20 24 32 40 56 72 88 112,?/engine_speed_50,0x5A44,84592
+0x096B2,2D 8pt u8 @096B2 (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x090EB,,20 24 32 40 56 72 88 112,?/engine_speed_50,0x5A44,84592
+0x096BE,High Coolant Temperature Increase Compensation Table,Fuel Delivery,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,31056
+0x096C6,2D 8pt u8 @096C6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2F570
 0x096CE,2D 8pt u8 @096CE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2F562
-0x096D6,2D 16pt u8 @096D6 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,2A7EA
-0x096E6,2D 16pt u8 @096E6 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,2A852
-0x096F6,2D 16pt u8 @096F6 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,2A7FA
-0x09706,2D 16pt u8 @09706 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,2A862
+0x096D6,2D 16pt u8 @096D6 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,2A7EA
+0x096E6,2D 16pt u8 @096E6 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,2A852
+0x096F6,2D 16pt u8 @096F6 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,2A7FA
+0x09706,2D 16pt u8 @09706 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,2A862
 0x09716,2D 16pt u8 @09716 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,2CF0A
 0x09726,2D 16pt u8 @09726 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,31FDC
 0x09736,2D 16pt u8 @09736 (ram_84EE),Unidentified 2D,unknown,1,16,8,0,0,,0x04140,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_84EE,0x5A6C,47982
 0x09746,2D 4pt u8 @09746 (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,35C14
 0x0974A,2D 4pt u8 @0974A (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,35C06
-0x0974E,2D 8pt u8 @0974E (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859F,0x593C,31622
-0x09756,2D 8pt u8 @09756 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,30D34
-0x09766,2D 8pt u8 @09766 (rpm_byte_ign_map),Unidentified 2D,unknown,1,8,8,0,0,,0x0908F,,0 16 32 48 64 80 96 112,?/rpm_byte_ign_map,0x5A44,30D70
-0x09776,2D 8pt u8 @09776 (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,0x09097,,0 32 64 96 128 160 192 224,?/ram_859F,0x5A44,30D7E
-0x0977E,2D 8pt u8 @0977E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,30DC0
+0x0974E,Target AFR Table (High Detonation),Fuel Delivery,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x593C,31622
+0x09756,2D 8pt u8 @09756 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,30D34
+0x09766,2D 8pt u8 @09766 (cyl_filling_pct),Unidentified 2D,unknown,1,8,8,0,0,,0x0908F,,0 16 32 48 64 80 96 112,?/cyl_filling_pct,0x5A44,30D70
+0x09776,2D 8pt u8 @09776 (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,0x09097,,0 32 64 96 128 160 192 224,?/engine_speed_25,0x5A44,30D7E
+0x0977E,2D 8pt u8 @0977E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,30DC0
 0x0978E,2D 8pt u8 @0978E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09A5E,,35 48 61 74 87 120 139 165,?/?,0x5A44,7B46C
 0x09796,2D 8pt u8 @09796 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09A5E,,35 48 61 74 87 120 139 165,?/?,0x5A44,7B49E
 0x0979E,2D 16pt u8 @0979E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,59852
@@ -144,111 +144,111 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x097EE,2D 16pt u8 @097EE (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,5952C
 0x09804,2D 8pt u8 @09804 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2A730
 0x0980C,2D 8pt u8 @0980C (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2A6EE
-0x09814,2D 8pt u8 @09814 (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_859E,0x593C,2FCC8
+0x09814,2D 8pt u8 @09814 (engine_speed_12p5_byte),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/engine_speed_12p5_byte,0x593C,2FCC8
 0x0981C,2D 8pt u8 @0981C (0002FCB8),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/0002FCB8,0x593C,2FCBE
-0x09848,2D 16pt u8 @09848 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,2D5FA
+0x09848,Bosch Fuel Cut Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2D5FA
 0x09868,2D 16pt u8 @09868 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,222C4
-0x0987C,2D 16pt u8 @0987C (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,2D608
-0x0988C,2D 16pt u8 @0988C (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,229F2
+0x0987C,JECS Fuel Cut Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2D608
+0x0988C,Target Idle RPM Table,Idle Speed Control,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,229F2
 0x0989C,2D 8pt u8 @0989C (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,233B0
 0x098B4,2D 16pt u8 @098B4 (#80),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/#80; ?/?,0x5954,222EA 22302 24BAA
 0x098D4,2D 16pt u8 @098D4 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,222F6 2230C 24BAA
 0x098E4,2D 16pt u8 @098E4 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,262E2
-0x098F4,2D 16pt u8 @098F4 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,2D98A
+0x098F4,JECS Fuel Restore Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2D98A
 0x0990C,2D 16pt u8 @0990C (?),Unidentified 2D,unknown,1,16,8,0,0,,0x0991C,,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0,?/?,0x5A6C,754DC
 0x0992C,2D 8pt u8 @0992C (?),Unidentified 2D,unknown,1,8,8,0,0,,0x0904F,,0 4 8 12 16 20 28 40,?/?,0x5A44,4A442
 0x09954,2D 8pt u8 @09954 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,258BA
 0x0995C,2D 8pt u8 @0995C (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,7EB48
 0x09974,2D 16pt u8 @09974 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,26042
-0x09984,2D 4pt u8 @09984 (ram_8489),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/ram_8489,0x5924,244C4
-0x09998,2D 8pt u8 @09998 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,242D4
-0x099A0,2D 8pt u8 @099A0 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,242E4
-0x099A8,2D 8pt u8 @099A8 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,24BE4 4C2D4 4C2F2
-0x099B0,2D 16pt u8 @099B0 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,2D97A
+0x09984,2D 4pt u8 @09984 (coolant_temp_index),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/coolant_temp_index,0x5924,244C4
+0x09998,2D 8pt u8 @09998 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,242D4
+0x099A0,2D 8pt u8 @099A0 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,242E4
+0x099A8,2D 8pt u8 @099A8 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,24BE4 4C2D4 4C2F2
+0x099B0,Bosch Fuel Restore Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2D97A
 0x099C4,2D 16pt u8 @099C4 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,6DF24
 0x099EE,2D 8pt u8 @099EE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29D60
 0x099F6,2D 16pt u8 @099F6 (?),Unidentified 2D,unknown,1,16,8,0,0,,0x090B3,,0 5 6 25 50 75 100 125 150 175 200 225 255 255 255 255,?/?,0x5A6C,7FEDC
 0x09A06,2D 16pt u8 @09A06 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,3008C
-0x09A16,2D 16pt u8 @09A16 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,3009E
+0x09A16,2D 16pt u8 @09A16 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,3009E
 0x09A26,2D 16pt u8 @09A26 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,428DE
 0x09A3E,2D 8pt u8 @09A3E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09DFA,,0 50 100 150 200 250 253 255,?/?,0x5A44,3EFB6
 0x09A46,2D 8pt u8 @09A46 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,2E1AC
-0x09A4E,2D 8pt u8 @09A4E (ram_8491),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8491,0x593C,1DD5E
+0x09A4E,2D 8pt u8 @09A4E (coolant_temp_index_2),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index_2,0x593C,1DD5E
 0x09A56,2D 8pt u8 @09A56 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x0926D,,0 0 0 0 0 0 0 0,?/?,0x5A44,263A4
 0x09A66,2D 8pt u8 @09A66 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,703CA
 0x09A76,2D 8pt u8 @09A76 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09E02,,0 25 50 75 100 125 150 175,?/?,0x5A44,3EFC4
-0x09A7E,2D 8pt u8 @09A7E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2FA14
+0x09A7E,2D 8pt u8 @09A7E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2FA14
 0x09A8E,2D 8pt u8 @09A8E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x09466,,0 30 50 60 70 80 100 126,?/?,0x5A44,4246A
 0x09A96,2D 8pt u8 @09A96 (ram_8499),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8499,0x593C,1C2CC
 0x09A9E,2D 8pt u8 @09A9E (ram_8499),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8499,0x593C,1C326
-0x09AA6,2D 8pt u8 @09AA6 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,23922
-0x09ACE,2D 8pt u8 @09ACE (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
-0x09AD6,2D 8pt u8 @09AD6 (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
-0x09ADE,2D 8pt u8 @09ADE (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
-0x09AEE,2D 8pt u8 @09AEE (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
-0x09AF6,2D 8pt u8 @09AF6 (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
-0x09AFE,2D 8pt u8 @09AFE (ram_859C),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/ram_859C,0x5A44,4374C
+0x09AA6,2D 8pt u8 @09AA6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,23922
+0x09ACE,2D 8pt u8 @09ACE (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
+0x09AD6,2D 8pt u8 @09AD6 (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
+0x09ADE,2D 8pt u8 @09ADE (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
+0x09AEE,2D 8pt u8 @09AEE (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
+0x09AF6,2D 8pt u8 @09AF6 (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
+0x09AFE,2D 8pt u8 @09AFE (engine_speed_50),Unidentified 2D,unknown,1,8,8,0,0,,0x09AE6,,40 48 56 64 72 80 88 96,?/engine_speed_50,0x5A44,4374C
 0x09B5A,2D 4pt u8 @09B5A (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,6E27A
 0x09B5E,2D 32pt u8 @09B5E (ram_9785),Unidentified 2D,unknown,1,32,8,0,0,,uniform,,0 8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248,?/ram_9785,0x596C,20632
 0x09B9E,2D 16pt u8 @09B9E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,7E97A
-0x09BAE,2D 8pt u8 @09BAE (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,0x091C0,,0 0 0 0 0 0 0 0,?/ram_859E,0x5A44,2642A
+0x09BAE,2D 8pt u8 @09BAE (engine_speed_12p5_byte),Unidentified 2D,unknown,1,8,8,0,0,,0x091C0,,0 0 0 0 0 0 0 0,?/engine_speed_12p5_byte,0x5A44,2642A
 0x09BB6,2D 16pt u8 @09BB6 (ram_1CE6),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_1CE6,0x5954,1D004
 0x09BC6,2D 8pt u8 @09BC6 (?),Unidentified 2D,unknown,1,8,8,0,0,,0x090DB,,0 5 13 18 23 25 28 100,?/?,0x5A44,1E1E2
-0x09BD2,2D 16pt u8 @09BD2 (ram_859E),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859E,0x5954,30EA6
-0x09BE2,2D 16pt u8 @09BE2 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,1ED40
+0x09BD2,2D 16pt u8 @09BD2 (engine_speed_12p5_byte),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_12p5_byte,0x5954,30EA6
+0x09BE2,2D 16pt u8 @09BE2 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,1ED40
 0x09BF2,2D 16pt u8 @09BF2 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,598CE
-0x09C16,2D 8pt u8 @09C16 (ram_859E),Unidentified 2D,unknown,1,8,8,0,0,,0x091C0,,0 0 0 0 0 0 0 0,?/ram_859E,0x5A44,26456
-0x09C2E,2D 16pt u8 @09C2E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31F8E 322A2
-0x09C3E,2D 16pt u8 @09C3E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31F98 322CC
-0x09C4E,2D 16pt u8 @09C4E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31FA2 322F6
-0x09C5E,2D 16pt u8 @09C5E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31FAC 32320
-0x09C6E,2D 16pt u8 @09C6E (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,31FB6 3234A
+0x09C16,2D 8pt u8 @09C16 (engine_speed_12p5_byte),Unidentified 2D,unknown,1,8,8,0,0,,0x091C0,,0 0 0 0 0 0 0 0,?/engine_speed_12p5_byte,0x5A44,26456
+0x09C2E,2D 16pt u8 @09C2E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31F8E 322A2
+0x09C3E,2D 16pt u8 @09C3E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31F98 322CC
+0x09C4E,2D 16pt u8 @09C4E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31FA2 322F6
+0x09C5E,2D 16pt u8 @09C5E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31FAC 32320
+0x09C6E,2D 16pt u8 @09C6E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,31FB6 3234A
 0x09C7E,2D 16pt u8 @09C7E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,42896
 0x09C8E,2D 8pt u8 @09C8E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x090E3,,7 31 39 46 54 62 70 200,?/?,0x5A44,1E182
-0x09C96,2D 16pt u8 @09C96 (ram_8491),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8491,0x5954,118E4
-0x09CB6,2D 8pt u8 @09CB6 (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,0x09CA6,,255 255 255 255 255 255 255 255,?/ram_859F,0x5A44,4CF14
-0x09CBE,2D 8pt u8 @09CBE (ram_859F),Unidentified 2D,unknown,1,8,8,0,0,,0x09CAE,,255 255 255 255 255 255 255 255,?/ram_859F,0x5A44,4FDB0
-0x09CC6,2D 8pt u8 @09CC6 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,29D54
-0x09CCE,2D 16pt u8 @09CCE (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,268BA
+0x09C96,2D 16pt u8 @09C96 (coolant_temp_index_2),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index_2,0x5954,118E4
+0x09CB6,2D 8pt u8 @09CB6 (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,0x09CA6,,255 255 255 255 255 255 255 255,?/engine_speed_25,0x5A44,4CF14
+0x09CBE,2D 8pt u8 @09CBE (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,0x09CAE,,255 255 255 255 255 255 255 255,?/engine_speed_25,0x5A44,4FDB0
+0x09CC6,2D 8pt u8 @09CC6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,29D54
+0x09CCE,2D 16pt u8 @09CCE (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,268BA
 0x09CDE,2D 8pt u8 @09CDE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,597E8
 0x09CE6,2D 32pt u8 @09CE6 (ram_8570),Unidentified 2D,unknown,1,32,8,0,0,,uniform,,0 8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248,?/ram_8570; ?/?,0x596C,1188C 118C2 1CBD8 1CE64 1D034 20184 202AC 58150
-0x09D06,2D 16pt u8 @09D06 (ram_8489),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_8489,0x5954,82300
-0x09D16,2D 16pt u8 @09D16 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,70C0C
-0x09D26,2D 16pt u8 @09D26 (ram_859F),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_859F,0x5954,70BF2
-0x09D36,2D 8pt u8 @09D36 (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,8488C
-0x09D3E,2D 8pt u8 @09D3E (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,848BA
+0x09D06,TCS Fuel Cut Prohibition Speed Table,Traction Control System,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,82300
+0x09D16,2D 16pt u8 @09D16 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,70C0C
+0x09D26,2D 16pt u8 @09D26 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,70BF2
+0x09D36,2D 8pt u8 @09D36 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,8488C
+0x09D3E,2D 8pt u8 @09D3E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,848BA
 0x09D66,2D 4pt u8 @09D66 (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,2B85E 2B8BA
 0x09D7A,2D 8pt u8 @09D7A (ram_1944),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_1944; ?/ram_1945,0x593C,2B7C2 2B7E2
-0x09DA2,2D 16pt u8 @09DA2 (ram_859C),Unidentified 2D,unknown,1,16,8,0,0,,0x09D92,,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,?/ram_859C,0x5A6C,2B6EE
+0x09DA2,2D 16pt u8 @09DA2 (engine_speed_50),Unidentified 2D,unknown,1,16,8,0,0,,0x09D92,,8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128,?/engine_speed_50,0x5A6C,2B6EE
 0x09DD2,2D 8pt u8 @09DD2 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,7086A
 0x09DDA,2D 8pt u8 @09DDA (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,7087C
-0x09E0A,2D 8pt u8 @09E0A (ram_8489),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_8489,0x593C,2F264
+0x09E0A,2D 8pt u8 @09E0A (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2F264
 0x09E12,2D 8pt u8 @09E12 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,5338A
 0x09E96,2D 16pt u16 @09E96 (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0AAE2,,10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160,?/?,0x5ABC,3F7E4
 0x09EB6,2D 16pt u16 @09EB6 (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0AAE2,,10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160,?/?,0x5ABC,3F7E4
-0x09ED6,2D 32pt u16 @09ED6 (#28),Unidentified 2D,unknown,1,32,16,0,0,,0x0A932,,0 8 16 28 32 40 48 56 64 76 92 108 128 152 180 212 252 300 352 420 496 588 696 820 972 1152 1364 1616 1912 2264 2680 3172,?/#28; ?/ram_23F0; ?/?,0x5AE4,1E8E2 50422 504FE 50AB8 510C0
+0x09ED6,Target Throttle Valve Opening Table,Electronic Throttle Control,ce811,1,32,16,0,0,,0x0A932,,0 8 16 28 32 40 48 56 64 76 92 108 128 152 180 212 252 300 352 420 496 588 696 820 972 1152 1364 1616 1912 2264 2680 3172,?/#28; ?/ram_23F0; ?/?,0x5AE4,1E8E2 50422 504FE 50AB8 510C0
 0x09F6C,2D 8pt u16 @09F6C (ram_2B94),Unidentified 2D,unknown,1,8,16,0,0,,0x09FBC,,0 5128 5641 15385 15897 25641 51282 65535,?/ram_2B94,0x5A94,4B2F8
 0x09F8C,2D 8pt u16 @09F8C (ram_8542),Unidentified 2D,unknown,1,8,16,0,0,,0x09F7C,,12 12 12 12 12 12 12 12,?/ram_8542,0x5A94,53202
-0x0A1E8,MAF sensor linearisation (64 pt),Sensors,confirmed,1,64,16,0,0,,uniform,,0 256 512 768 1024 1280 1536 1792 2048 2304 2560 2816 3072 3328 3584 3840 4096 4352 4608 4864 5120 5376 5632 5888 6144 6400 6656 6912 7168 7424 7680 7936 8192 8448 8704 8960 9216 9472 9728 9984 10240 10496 10752 11008 11264 11520 11776 12032 12288 12544 12800 13056 13312 13568 13824 14080 14336 14592 14848 15104 15360 15616 15872 16128,?/ram_1BD8,0x59E8,1DEFA
+0x0A1E8,MAF Table,Airflow,ce811,1,64,16,0,0,,uniform,,0 256 512 768 1024 1280 1536 1792 2048 2304 2560 2816 3072 3328 3584 3840 4096 4352 4608 4864 5120 5376 5632 5888 6144 6400 6656 6912 7168 7424 7680 7936 8192 8448 8704 8960 9216 9472 9728 9984 10240 10496 10752 11008 11264 11520 11776 12032 12288 12544 12800 13056 13312 13568 13824 14080 14336 14592 14848 15104 15360 15616 15872 16128,?/maf_sensor_voltage,0x59E8,1DEFA
 0x0A268,2D 8pt u16 @0A268 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,523CC
 0x0A278,2D 8pt u16 @0A278 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,523CC
 0x0A2CC,2D 8pt u16 @0A2CC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB02,,0 10 20 30 40 110 180 200,?/?,0x5A94,3D9E0 3DA26
 0x0A2DC,2D 8pt u16 @0A2DC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB12,,0 132 150 160 180 200 201 400,?/?,0x5A94,3DAE0 3DB1A
-0x0A2EC,2D 16pt u16 @0A2EC (ram_8489),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/ram_8489,0x59B4,26AE8
-0x0A37C,2D 32pt u16 @0A37C (ram_1C8C),Unidentified 2D,unknown,1,32,16,0,0,,uniform,,0 2048 4096 6144 8192 10240 12288 14336 16384 18432 20480 22528 24576 26624 28672 30720 32768 34816 36864 38912 40960 43008 45056 47104 49152 51200 53248 55296 57344 59392 61440 63488,?/ram_1C8C,0x59CC,1E796
+0x0A2EC,2D 16pt u16 @0A2EC (coolant_temp_index),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x59B4,26AE8
+0x0A37C,Throttle Body Opening Area Calibration Table,Electronic Throttle Control,ce811,1,32,16,0,0,,uniform,,0 2048 4096 6144 8192 10240 12288 14336 16384 18432 20480 22528 24576 26624 28672 30720 32768 34816 36864 38912 40960 43008 45056 47104 49152 51200 53248 55296 57344 59392 61440 63488,?/ram_1C8C,0x59CC,1E796
 0x0A3BC,2D 16pt u16 @0A3BC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E742
 0x0A3DC,2D 16pt u16 @0A3DC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E5E6 8CB1E
 0x0A3FC,2D 16pt u16 @0A3FC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E742
 0x0A41C,2D 16pt u16 @0A41C (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E74C
 0x0A43C,2D 8pt u16 @0A43C (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,4EF38
 0x0A44C,2D 16pt u16 @0A44C (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0AB22,,0 128 256 384 510 613 660 693 731 768 896 1024 1400 1600 1604 1606,?/?,0x5ABC,3F378 3F3D8
-0x0A46C,2D 16pt u16 @0A46C (ram_859F),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/ram_859F,0x59B4,580EA
+0x0A46C,Load Base Fuel Schedule Table,Fuel Delivery,ce811,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/engine_speed_25,0x59B4,580EA
 0x0A4AC,2D 4pt u16 @0A4AC (?),Unidentified 2D,unknown,1,4,16,0,0,,uniform,,0 16384 32768 49152,?/?,0x5984,595A2
 0x0A4B4,2D 4pt u16 @0A4B4 (?),Unidentified 2D,unknown,1,4,16,0,0,,uniform,,0 16384 32768 49152,?/?,0x5984,595B0
 0x0A4DC,2D 16pt u16 @0A4DC (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0A53C,,0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150,?/?,0x5ABC,78F06
 0x0A4FC,2D 16pt u16 @0A4FC (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0A53C,,0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150,?/?,0x5ABC,79212
 0x0A55C,2D 16pt u16 @0A55C (#0),Unidentified 2D,unknown,1,16,16,0,0,,0x0A01C,,0 3642 3643 10307 14918 19878 24335 28558 32085 34642 36580 38400 44800 51200 57600 64000,?/#0; ?/?,0x5ABC,20A0C 20B52
-0x0A57C,2D 8pt u16 @0A57C (ram_8489),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/ram_8489,0x599C,2AB9C
+0x0A57C,2D 8pt u16 @0A57C (coolant_temp_index),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/coolant_temp_index,0x599C,2AB9C
 0x0A58C,2D 16pt u16 @0A58C (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,2ABB8
 0x0A5AC,2D 8pt u16 @0A5AC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB52,,32768 32846 32924 33002 33081 33159 33237 33315,?/?,0x5A94,3EB64 3EC20
 0x0A5BC,2D 8pt u16 @0A5BC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB62,,32768 32846 32924 33002 33081 33159 33237 33315,?/?,0x5A94,3EBA8 3EC88
@@ -265,7 +265,7 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0A6D4,2D 16pt u16 @0A6D4 (ram_2586),Unidentified 2D,unknown,1,16,16,0,0,,0x0A0DC,,200 250 300 350 375 400 425 450 475 500 525 550 600 650 700 750,?/ram_2586; ?/ram_258A,0x5ABC,3A4E2 3A60E
 0x0A6F4,2D 8pt u16 @0A6F4 (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0A0FC,,200 300 400 450 500 600 700 750,?/?,0x5A94,389F8
 0x0A704,2D 8pt u16 @0A704 (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0A0FC,,200 300 400 450 500 600 700 750,?/?,0x5A94,38A22
-0x0A714,2D 16pt u16 @0A714 (ram_8489),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/ram_8489,0x59B4,7098A
+0x0A714,2D 16pt u16 @0A714 (coolant_temp_index),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x59B4,7098A
 0x0A758,2D 8pt u16 @0A758 (ram_8542),Unidentified 2D,unknown,1,8,16,0,0,,0x0A768,,200 400 600 800 1000 1200 1400 1600,?/ram_8542; ?/?,0x5A94,5352A 8B566
 0x0A778,2D 16pt u16 @0A778 (ram_26DE),Unidentified 2D,unknown,1,16,16,0,0,,0x0A0BC,,0 64 128 192 256 320 384 512 768 1280 2048 3072 4608 7168 10752 16384,?/ram_26DE; ?/?,0x5ABC,7B4B4 7BD32
 0x0A798,2D 8pt u16 @0A798 (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB72,,32768 32846 32885 32924 32944 32963 33002 33295,?/?,0x5A94,3EFE8 3F05C
@@ -282,10 +282,10 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0A912,2D 8pt u16 @0A912 (ram_901E),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB42,,0 68 127 205 390 585 856 1427,?/ram_901E,0x5A94,3FA26
 0x0A922,2D 8pt u16 @0A922 (ram_901E),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB42,,0 68 127 205 390 585 856 1427,?/ram_901E,0x5A94,3FB22
 0x0A932,2D 32pt u16 @0A932 (ram_1148),Unidentified 2D,unknown,1,32,16,0,0,,0x09ED6,,88 105 122 149 158 177 197 217 239 271 317 366 430 513 617 745 921 1153 1431 1815 2337 3051 4001 5238 6959 9279 12379 16537 21990 29094 37675 47699,?/ram_1148; ?/ram_1886; ?/ram_2D36,0x5AE4,4CE28 4CE54 4E834
-0x0A982,2D 8pt u16 @0A982 (ram_8489),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/ram_8489; ?/ram_8491,0x599C,11EDA 1EB32
+0x0A982,Cranking Base Fuel Schedule Table,Engine Start Performance,ce811,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/coolant_temp_index; ?/coolant_temp_index_2,0x599C,11EDA 1EB32
 0x0A992,2D 8pt u16 @0A992 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,7E8EC
-0x0A9A2,2D 32pt u16 @0A9A2 (?),Unidentified 2D,unknown,1,32,16,0,0,,0x0A892,,0 503 1007 1510 2014 2517 3020 3524 4027 4531 5035 5556 6123 6759 7490 8352 9404 9862 10321 10779 11369 11991 12666 13508 14457 15632 17003 18759 21185 24945 30460 45187,?/?,0x5AE4,1E932 50560 51112
-0x0A9E2,2D 32pt u16 @0A9E2 (?),Unidentified 2D,unknown,1,32,16,0,0,,0x0A8D2,,2824 2873 2922 2971 3020 3069 3118 3167 3216 3264 3313 3362 4560 7003 9445 11888 14330 16773 19215 21657 24100 26542 28985 31427 33870 36312 38755 41197 43640 46082 48525 53333,?/?,0x5AE4,1E948 50582 51112
+0x0A9A2,Throttle Flow Potential Table,Electronic Throttle Control,ce811,1,32,16,0,0,,0x0A892,,0 503 1007 1510 2014 2517 3020 3524 4027 4531 5035 5556 6123 6759 7490 8352 9404 9862 10321 10779 11369 11991 12666 13508 14457 15632 17003 18759 21185 24945 30460 45187,?/?,0x5AE4,1E932 50560 51112
+0x0A9E2,Throttle Flow Potential Table (High Flow-Quantity),Electronic Throttle Control,ce811,1,32,16,0,0,,0x0A8D2,,2824 2873 2922 2971 3020 3069 3118 3167 3216 3264 3313 3362 4560 7003 9445 11888 14330 16773 19215 21657 24100 26542 28985 31427 33870 36312 38755 41197 43640 46082 48525 53333,?/?,0x5AE4,1E948 50582 51112
 0x0AA22,2D 8pt u16 @0AA22 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,4EC18
 0x0AA32,2D 16pt u16 @0AA32 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,52674
 0x0AA52,2D 16pt u16 @0AA52 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,81E9A
@@ -294,16 +294,16 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0AAB2,2D 16pt u16 @0AAB2 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E7A0
 0x0AE60,"3D 16x16 u16 @0AE60 (ram_1008 , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0B4F4,0x0B514,0 9 18 36 55 73 91 136 182 227 273 364 455 545 636 727,80 100 150 200 240 280 320 360 400 500 600 700 800 1000 1400 2000,ram_1008/?,0x5BA8,514B6
 0x0B060,"3D 16x16 u16 @0B060 (ram_1008 , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0B4F4,0x0B514,0 9 18 36 55 73 91 136 182 227 273 364 455 545 636 727,80 100 150 200 240 280 320 360 400 500 600 700 800 1000 1400 2000,ram_1008/?,0x5BA8,5149C
-0x0B260,"3D 16x16 u16 @0B260 (ram_857C , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0B4A4,0x0B534,0 96 128 192 256 384 512 640 768 896 1024 1152 1280 1408 1664 1920,0 2048 4096 8192 12288 16384 24576 32768 40960 49152 55296 57344 59392 61440 63488 65535,ram_857C/?,0x5BDC,51224 51BD0 51E46 51F2A
-0x0B4B4,2D 32pt u16 @0B4B4 (#0),Unidentified 2D,unknown,1,32,16,0,0,,0x0B6DE,,0 8 16 28 32 40 48 56 64 76 92 108 128 152 180 212 252 300 352 420 496 588 696 820 972 1152 1364 1616 1912 2264 2680 3172,?/#0; ?/#28; ?/ram_34C8; ?/?,0x5C58,507FC 50F70 50F7E 511B2
-0x0B554,2D 16pt u16 @0B554 (ram_8489),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/ram_8489,0x5C18,4FC70
+0x0B260,QH0/ Torque Conversion Map Trustful,Electronic Throttle Control,ce811,16,16,16,0,0,0x0B4A4,0x0B534,0 96 128 192 256 384 512 640 768 896 1024 1152 1280 1408 1664 1920,0 2048 4096 8192 12288 16384 24576 32768 40960 49152 55296 57344 59392 61440 63488 65535,engine_speed_3p125_b/?,0x5BDC,51224 51BD0 51E46 51F2A
+0x0B4B4,Target Throttle Valve Opening Table (Trustful),Electronic Throttle Control,ce811,1,32,16,0,0,,0x0B6DE,,0 8 16 28 32 40 48 56 64 76 92 108 128 152 180 212 252 300 352 420 496 588 696 820 972 1152 1364 1616 1912 2264 2680 3172,?/#0; ?/#28; ?/ram_34C8; ?/?,0x5C58,507FC 50F70 50F7E 511B2
+0x0B554,2D 16pt u16 @0B554 (coolant_temp_index),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x5C18,4FC70
 0x0B574,2D 16pt u16 @0B574 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F95A
 0x0B594,2D 16pt u16 @0B594 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F978
 0x0B5B4,2D 16pt u16 @0B5B4 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F990
 0x0B5D4,2D 32pt u16 @0B5D4 (ram_1AE8),Unidentified 2D,unknown,1,32,16,0,0,,0x0B654,,64512 64544 64576 64608 64640 64672 64704 64736 64768 64800 64832 64864 64896 64928 64960 64992 65024 65056 65088 65120 65152 65184 65216 65248 65280 65312 65344 65376 65408 65440 65472 65535,?/ram_1AE8,0x5C58,50FBA
 0x0B614,2D 32pt u16 @0B614 (ram_1AE8),Unidentified 2D,unknown,1,32,16,0,0,,0x0B694,,0 3072 6144 9216 12288 15360 18432 21504 24576 27648 30720 33792 36864 39936 43008 46080 49152 50176 51200 52224 53248 54272 55296 56320 57344 58368 59392 60416 61440 62464 63488 64512,?/ram_1AE8,0x5C58,50FAE
-0x0B654,2D 32pt u16 @0B654 (?),Unidentified 2D,unknown,1,32,16,0,0,,0x0B5D4,,2824 2873 2922 2971 3020 3069 3118 3167 3216 3264 3313 3362 4560 7003 9445 11888 14330 16773 19215 21657 24100 26542 28985 31427 33870 36312 38755 41197 43640 46082 48525 53333,?/?,0x5C58,506A6 5120A
-0x0B694,2D 32pt u16 @0B694 (?),Unidentified 2D,unknown,1,32,16,0,0,,0x0B614,,0 503 1007 1510 2014 2517 3020 3524 4027 4531 5035 5556 6123 6759 7490 8352 9404 9862 10321 10779 11369 11991 12666 13508 14457 15632 17003 18759 21185 24945 30460 45187,?/?,0x5C58,50684 5120A
+0x0B654,Throttle Flow Potential Table 2 (High Flow-Quantity),Electronic Throttle Control,ce811,1,32,16,0,0,,0x0B5D4,,2824 2873 2922 2971 3020 3069 3118 3167 3216 3264 3313 3362 4560 7003 9445 11888 14330 16773 19215 21657 24100 26542 28985 31427 33870 36312 38755 41197 43640 46082 48525 53333,?/?,0x5C58,506A6 5120A
+0x0B694,Throttle Flow Potential Table 2,Electronic Throttle Control,ce811,1,32,16,0,0,,0x0B614,,0 503 1007 1510 2014 2517 3020 3524 4027 4531 5035 5556 6123 6759 7490 8352 9404 9862 10321 10779 11369 11991 12666 13508 14457 15632 17003 18759 21185 24945 30460 45187,?/?,0x5C58,50684 5120A
 0x0B6DE,2D 32pt u16 @0B6DE (ram_1A92),Unidentified 2D,unknown,1,32,16,0,0,,0x0B4B4,,88 105 122 149 158 177 197 217 239 271 317 366 430 513 617 745 921 1153 1431 1815 2337 3051 4001 5238 6959 9279 12379 16537 21990 29094 37675 47699,?/ram_1A92; ?/ram_1AF0,0x5C58,4FCBC 4FD50
 0x0B71E,2D 16pt u16 @0B71E (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,51890
 0x0B73E,2D 16pt u16 @0B73E (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F984
