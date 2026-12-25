@@ -84,10 +84,10 @@ address,kind,bits,value,name,read_by_functions
 0x06325,scalar,8,0,,5461A
 0x06326,scalar,8,2,,119BC 2848C
 0x06327,scalar,8,20,,2AF44
-0x06328,scalar,8,0,,2BC62
-0x06329,scalar,8,4,,2AC6E 2BC62
-0x0632A,scalar,8,0,,2BB50
-0x0632B,scalar,8,15,,2AC6E 2BC62
+0x06328,scalar,8,0,Ignition Timing Initial Value,2BC62
+0x06329,scalar,8,4,Advance Side Maximum Change Width,2AC6E 2BC62
+0x0632A,scalar,8,0,Ignition Timing Change Rate Limiter,2BB50
+0x0632B,scalar,8,15,Advance Side Maximum Change Width (2),2AC6E 2BC62
 0x0632C,scalar,8,16,,2848C
 0x0632D,scalar,8,104,,2848C
 0x0632E,scalar,8,254,,223E4
@@ -153,7 +153,7 @@ address,kind,bits,value,name,read_by_functions
 0x06372,scalar,8,110,,360D0
 0x06373,scalar,8,162,,476C8
 0x06374,scalar,8,20,,476C8
-0x06375,scalar,8,0,,2AF44
+0x06375,scalar,8,0,Ignition Timing Compensation Advance Limiter,2AF44
 0x06376,scalar,8,2,,33940
 0x06377,scalar,8,110,,6C5DC 6D05E
 0x06378,scalar,8,75,,6C5DC 6D05E
@@ -287,7 +287,7 @@ address,kind,bits,value,name,read_by_functions
 0x0642E,scalar,8,55,,476C8
 0x06431,scalar,8,110,OBD/ignition angle offset constant,1954C 2BC62 2BE98
 0x06432,scalar,8,10,,6A794 6AAA8
-0x06433,scalar,8,55,,2D26E 6A794
+0x06433,scalar,8,55,C/S Backup Excuse Flag,2D26E 6A794
 0x06435,scalar,8,0,,E4A6 10B8A
 0x06436,scalar,8,254,,2D818
 0x06438,scalar,8,150,,69BC0 69DD6

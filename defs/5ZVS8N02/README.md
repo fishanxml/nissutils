@@ -49,7 +49,7 @@ This is **not** a fully defined ROM.
 
 * **Located:** 310 tables that go through the lookup library, plus entries known from the
   reference. No two located tables overlap and no axis decreases.
-* **Named:** the reference entries, the DTC flags and enable bits, and a few constants. 263 tables are still
+* **Named:** the reference entries, the donor matches, the DTC flags and enable bits, and a few constants. 251 tables are still
   unidentified. Where their input variable is known, their axes carry real units; their
   values stay raw.
 * **Not resolved:** 13 lookup calls whose pointers could not be recovered, and tables
@@ -60,6 +60,7 @@ This is **not** a fully defined ROM.
 * `confirmed`: fixed by a public standard or by the code structure, such as the RAM names
   from the OBD-II mode 01 handler (`0x1954C`) and the DTC table.
 * `ce811`: taken from the reference definition at the same address.
+* `matched`: carried over from a donor ROM by code similarity (see below).
 * `inferred`: reasoned from shape and use. Treat as a hypothesis.
 * `unknown`: located only.
 
@@ -98,6 +99,21 @@ Two things in it were not taken over:
   torque conversion map (`0xB260`).
 * `CE806.xml` (same firmware ID) swaps the names "Misfire Diagnosis Basic Map" and "Map A"
   relative to `CE811.xml`. The `CE811` naming is used here.
+
+## Names matched from donor ROMs
+
+`matched.csv` lists names carried over from another ROM, currently `CF48D` (350Z,
+firmware `6GIZ7N4`). For each table address in the donor's definition, the code that loads
+it was located in this ROM by comparing instruction sequences and matched RAM variables,
+and the address loaded here was read off.
+
+* **Test:** on names whose address here was already known, the method recovered 53. Two
+  others came out swapped: "Misfire Diagnosis Basic Map" and "Map A", where the result
+  agrees with `CE806.xml` instead of `CE811.xml`. The `CE811` names were left in place.
+* **Coverage:** most donor names were not matched. The donor is a later ECU with different
+  code, and some addresses are reached through a base pointer, which this method misses.
+* **Confidence:** `matched` is weaker than `ce811`. Identical stock values support a match,
+  but say little for tables that are flat (all 0, 128 or 255).
 
 ## Lookup library
 

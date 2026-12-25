@@ -1,0 +1,24 @@
+address,name,category,rows,cols,bytes_per_cell,expression,units,donor,donor_address,values_identical
+0x062CA,Advance Side Limiter,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07AD2,1
+0x06328,Ignition Timing Initial Value,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B35,1
+0x06329,Advance Side Maximum Change Width,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B36,1
+0x0632A,Ignition Timing Change Rate Limiter,Ignition Timing,1,1,1,x,REF/Deg,CF48D,0x07B37,1
+0x0632B,Advance Side Maximum Change Width (2),Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B38,1
+0x06375,Ignition Timing Compensation Advance Limiter,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B8B,1
+0x06433,C/S Backup Excuse Flag,Options,1,1,1,x,,CF48D,0x07C61,1
+0x0913F,High Octane Knock Limit Map,Ignition Timing,3,3,1,x,Degrees,CF48D,0x0B421,1
+0x09148,High Detonation Knock Limit Map,Ignition Timing,3,3,1,x,Degrees,CF48D,0x0B42A,1
+0x0931E,"Time of Closed Loop, GOV-Neutral Compensation Table",Constants,1,1,1,x,,CF48D,0x0B658,1
+0x09326,"Time of PI Control, GOV-Neutral Compensation Table",Idle Speed Control,1,8,1,x,Degrees,CF48D,0x0B660,1
+0x093DE,Unburned Gas Density Table,Ignition Timing,1,8,1,x*125,g/m^3,CF48D,0x0B724,1
+0x094C6,Target AFR MBT Compensation Table,Ignition Timing,1,8,1,x*0.78125,Compensation (%),CF48D,0x0B824,1
+0x09786,LTFT Map BFS Axis,Fuel Delivery,1,8,1,x*0.125,Injector Pulsewidth (ms),CF48D,0x0BBD8,1
+0x09840,LTFT Map RPM Axis,Fuel Delivery,1,8,1,x*50,Engine Speed (RPM),CF48D,0x0BC9A,1
+0x099EE,Target AFR MBT Compensation Table 2,Ignition Timing,1,8,1,x*0.78125,Compensation (%),CF48D,0x0BE90,1
+0x09CB6,TVO Upper Limit Table,Electronic Throttle Control,1,8,1,x*0.3575,Degrees,CF48D,0x0C200,1
+0x09CC6,Coolant Temperature MBT Compensation Table 2,Ignition Timing,1,8,1,x*0.78125,Compensation (%),CF48D,0x0C210,1
+0x0A2EC,ISC Opening Area Upper Limit Table,Idle Speed Control,1,16,2,x*0.0008,Accelerator Pedal Opening Area (cm^2),CF48D,0x0C9C0,0
+0x0A44C,AFR Conversion Table,Diagnostics,1,16,2,x*0.002,AFR (Gasoline Scale),CF48D,0x0CB40,1
+0x0A644,QH0 High Flow Quantity Table,Airflow,1,16,2,x*0.001525879,QH0 Flow Potential (%),CF48D,0x0CE98,1
+0x0A664,QH0 Low Flow Quantity Table,Airflow,1,16,2,x*0.001525879,QH0 Flow Potential (%),CF48D,0x0CEB8,1
+0x0B554,ISC Opening Area Upper Limit Table 2,Idle Speed Control,1,16,2,x*0.0008,Accelerator Pedal Opening Area (cm^2),CF48D,0x0DEC2,0

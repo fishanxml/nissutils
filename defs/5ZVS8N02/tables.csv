@@ -54,8 +54,8 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0929E,2D 16pt u8 @0929E (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2A618
 0x0930E,Drive Idle Ignition Timing Addition Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A096
 0x09316,Neutral Idle Ignition Timing Addition Table,Idle Speed Control,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A006
-0x0931E,2D 8pt u8 @0931E (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A020
-0x09326,2D 8pt u8 @09326 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A074
+0x0931E,"Time of Closed Loop, GOV-Neutral Compensation Table",Constants,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A020
+0x09326,"Time of PI Control, GOV-Neutral Compensation Table",Idle Speed Control,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2A074
 0x0932E,2D 16pt u8 @0932E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,320DA
 0x0933E,2D 8pt u8 @0933E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x0903F,,0 4 7 17 18 19 20 22,?/?,0x5A44,4906C
 0x09356,2D 8pt u8 @09356 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,542C6
@@ -63,7 +63,7 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x093AE,Cranking Ignition Timing Table,Engine Start Performance,ce811,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,2AB18
 0x093BE,2D 8pt u8 @093BE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,43DFC
 0x093CE,2D 16pt u8 @093CE (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,266E4 266F8
-0x093DE,2D 8pt u8 @093DE (cyl_filling_pct),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/cyl_filling_pct,0x593C,29BC2
+0x093DE,Unburned Gas Density Table,Ignition Timing,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/cyl_filling_pct,0x593C,29BC2
 0x093E6,2D 16pt u8 @093E6 (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,30E38
 0x093F6,2D 8pt u8 @093F6 (ram_848A),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_848A,0x593C,59780
 0x093FE,2D 4pt u8 @093FE (?),Unidentified 2D,unknown,1,4,8,0,0,,uniform,,0 64 128 192,?/?,0x5924,20FD8
@@ -77,7 +77,7 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0946E,2D 16pt u8 @0946E (ram_1CE6),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/ram_1CE6,0x5954,1D016
 0x0947E,2D 8pt u8 @0947E (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,470E0
 0x094B6,Fuel Cut Timing Retard Delay Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,42AE4
-0x094C6,2D 8pt u8 @094C6 (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29C6A
+0x094C6,Target AFR MBT Compensation Table,Ignition Timing,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29C6A
 0x094CE,2D 8pt u8 @094CE (ram_855E),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/ram_855E,0x593C,1F468
 0x094D6,2D 8pt u8 @094D6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,29BF6
 0x094DE,2D 8pt u8 @094DE (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,32592
@@ -166,7 +166,7 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x099A8,2D 8pt u8 @099A8 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,24BE4 4C2D4 4C2F2
 0x099B0,Bosch Fuel Restore Table,Fuel Delivery,ce811,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,2D97A
 0x099C4,2D 16pt u8 @099C4 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,6DF24
-0x099EE,2D 8pt u8 @099EE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29D60
+0x099EE,Target AFR MBT Compensation Table 2,Ignition Timing,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,29D60
 0x099F6,2D 16pt u8 @099F6 (?),Unidentified 2D,unknown,1,16,8,0,0,,0x090B3,,0 5 6 25 50 75 100 125 150 175 200 225 255 255 255 255,?/?,0x5A6C,7FEDC
 0x09A06,2D 16pt u8 @09A06 (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,3008C
 0x09A16,2D 16pt u8 @09A16 (engine_speed_25),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/engine_speed_25,0x5954,3009E
@@ -206,9 +206,9 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x09C7E,2D 16pt u8 @09C7E (?),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/?,0x5954,42896
 0x09C8E,2D 8pt u8 @09C8E (?),Unidentified 2D,unknown,1,8,8,0,0,,0x090E3,,7 31 39 46 54 62 70 200,?/?,0x5A44,1E182
 0x09C96,2D 16pt u8 @09C96 (coolant_temp_index_2),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index_2,0x5954,118E4
-0x09CB6,2D 8pt u8 @09CB6 (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,0x09CA6,,255 255 255 255 255 255 255 255,?/engine_speed_25,0x5A44,4CF14
+0x09CB6,TVO Upper Limit Table,Electronic Throttle Control,matched,1,8,8,0,0,,0x09CA6,,255 255 255 255 255 255 255 255,?/engine_speed_25,0x5A44,4CF14
 0x09CBE,2D 8pt u8 @09CBE (engine_speed_25),Unidentified 2D,unknown,1,8,8,0,0,,0x09CAE,,255 255 255 255 255 255 255 255,?/engine_speed_25,0x5A44,4FDB0
-0x09CC6,2D 8pt u8 @09CC6 (coolant_temp_index),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,29D54
+0x09CC6,Coolant Temperature MBT Compensation Table 2,Ignition Timing,matched,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/coolant_temp_index,0x593C,29D54
 0x09CCE,2D 16pt u8 @09CCE (coolant_temp_index),Unidentified 2D,unknown,1,16,8,0,0,,uniform,,0 16 32 48 64 80 96 112 128 144 160 176 192 208 224 240,?/coolant_temp_index,0x5954,268BA
 0x09CDE,2D 8pt u8 @09CDE (?),Unidentified 2D,unknown,1,8,8,0,0,,uniform,,0 32 64 96 128 160 192 224,?/?,0x593C,597E8
 0x09CE6,2D 32pt u8 @09CE6 (ram_8570),Unidentified 2D,unknown,1,32,8,0,0,,uniform,,0 8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248,?/ram_8570; ?/?,0x596C,1188C 118C2 1CBD8 1CE64 1D034 20184 202AC 58150
@@ -234,14 +234,14 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0A278,2D 8pt u16 @0A278 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,523CC
 0x0A2CC,2D 8pt u16 @0A2CC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB02,,0 10 20 30 40 110 180 200,?/?,0x5A94,3D9E0 3DA26
 0x0A2DC,2D 8pt u16 @0A2DC (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0AB12,,0 132 150 160 180 200 201 400,?/?,0x5A94,3DAE0 3DB1A
-0x0A2EC,2D 16pt u16 @0A2EC (coolant_temp_index),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x59B4,26AE8
+0x0A2EC,ISC Opening Area Upper Limit Table,Idle Speed Control,matched,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x59B4,26AE8
 0x0A37C,Throttle Body Opening Area Calibration Table,Electronic Throttle Control,ce811,1,32,16,0,0,,uniform,,0 2048 4096 6144 8192 10240 12288 14336 16384 18432 20480 22528 24576 26624 28672 30720 32768 34816 36864 38912 40960 43008 45056 47104 49152 51200 53248 55296 57344 59392 61440 63488,?/ram_1C8C,0x59CC,1E796
 0x0A3BC,2D 16pt u16 @0A3BC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E742
 0x0A3DC,2D 16pt u16 @0A3DC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E5E6 8CB1E
 0x0A3FC,2D 16pt u16 @0A3FC (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E742
 0x0A41C,2D 16pt u16 @0A41C (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,4E74C
 0x0A43C,2D 8pt u16 @0A43C (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,4EF38
-0x0A44C,2D 16pt u16 @0A44C (?),Unidentified 2D,unknown,1,16,16,0,0,,0x0AB22,,0 128 256 384 510 613 660 693 731 768 896 1024 1400 1600 1604 1606,?/?,0x5ABC,3F378 3F3D8
+0x0A44C,AFR Conversion Table,Diagnostics,matched,1,16,16,0,0,,0x0AB22,,0 128 256 384 510 613 660 693 731 768 896 1024 1400 1600 1604 1606,?/?,0x5ABC,3F378 3F3D8
 0x0A46C,Load Base Fuel Schedule Table,Fuel Delivery,ce811,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/engine_speed_25,0x59B4,580EA
 0x0A4AC,2D 4pt u16 @0A4AC (?),Unidentified 2D,unknown,1,4,16,0,0,,uniform,,0 16384 32768 49152,?/?,0x5984,595A2
 0x0A4B4,2D 4pt u16 @0A4B4 (?),Unidentified 2D,unknown,1,4,16,0,0,,uniform,,0 16384 32768 49152,?/?,0x5984,595B0
@@ -257,8 +257,8 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0A614,2D 8pt u16 @0A614 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,2F3FA
 0x0A624,2D 8pt u16 @0A624 (?),Unidentified 2D,unknown,1,8,16,0,0,,0x0A0AC,,0 190 400 600 770 800 870 930,?/?,0x5A94,404BA
 0x0A634,2D 8pt u16 @0A634 (ram_15DC),Unidentified 2D,unknown,1,8,16,0,0,,0x0A0AC,,0 190 400 600 770 800 870 930,?/ram_15DC,0x5A94,404CE
-0x0A644,2D 16pt u16 @0A644 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,1E842
-0x0A664,2D 16pt u16 @0A664 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,1E842
+0x0A644,QH0 High Flow Quantity Table,Airflow,matched,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,1E842
+0x0A664,QH0 Low Flow Quantity Table,Airflow,matched,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,1E842
 0x0A684,2D 16pt u16 @0A684 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x59B4,50892
 0x0A6A4,2D 8pt u16 @0A6A4 (?),Unidentified 2D,unknown,1,8,16,0,0,,uniform,,0 8192 16384 24576 32768 40960 49152 57344,?/?,0x599C,508EC
 0x0A6B4,2D 16pt u16 @0A6B4 (ram_2584),Unidentified 2D,unknown,1,16,16,0,0,,0x0A0DC,,200 250 300 350 375 400 425 450 475 500 525 550 600 650 700 750,?/ram_2584; ?/ram_2588,0x5ABC,3A48A 3A5B0
@@ -296,7 +296,7 @@ address,name,category,confidence,rows,cols,bits,signed,bit7_flag,y_axis_addr,x_a
 0x0B060,"3D 16x16 u16 @0B060 (ram_1008 , ?)",Unidentified 3D,unknown,16,16,16,0,0,0x0B4F4,0x0B514,0 9 18 36 55 73 91 136 182 227 273 364 455 545 636 727,80 100 150 200 240 280 320 360 400 500 600 700 800 1000 1400 2000,ram_1008/?,0x5BA8,5149C
 0x0B260,QH0/ Torque Conversion Map Trustful,Electronic Throttle Control,ce811,16,16,16,0,0,0x0B4A4,0x0B534,0 96 128 192 256 384 512 640 768 896 1024 1152 1280 1408 1664 1920,0 2048 4096 8192 12288 16384 24576 32768 40960 49152 55296 57344 59392 61440 63488 65535,engine_speed_3p125_b/?,0x5BDC,51224 51BD0 51E46 51F2A
 0x0B4B4,Target Throttle Valve Opening Table (Trustful),Electronic Throttle Control,ce811,1,32,16,0,0,,0x0B6DE,,0 8 16 28 32 40 48 56 64 76 92 108 128 152 180 212 252 300 352 420 496 588 696 820 972 1152 1364 1616 1912 2264 2680 3172,?/#0; ?/#28; ?/ram_34C8; ?/?,0x5C58,507FC 50F70 50F7E 511B2
-0x0B554,2D 16pt u16 @0B554 (coolant_temp_index),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x5C18,4FC70
+0x0B554,ISC Opening Area Upper Limit Table 2,Idle Speed Control,matched,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/coolant_temp_index,0x5C18,4FC70
 0x0B574,2D 16pt u16 @0B574 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F95A
 0x0B594,2D 16pt u16 @0B594 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F978
 0x0B5B4,2D 16pt u16 @0B5B4 (?),Unidentified 2D,unknown,1,16,16,0,0,,uniform,,0 4096 8192 12288 16384 20480 24576 28672 32768 36864 40960 45056 49152 53248 57344 61440,?/?,0x5C18,4F990
