@@ -9,6 +9,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .checksum import Checksum, block_checksum
+from .rom import Rom
 
 STORAGE = {"uint8": "B", "int8": "b", "uint16": "H", "int16": "h",
            "uint32": "I", "int32": "i", "float": "f"}
@@ -23,6 +24,7 @@ class Scaling:
     units: str = ""
     expression: str = "x"
     decimals: int = 2
+    to_raw: str | None = None       # inverse expression, if the definition has one
 
 
 @dataclass
@@ -65,7 +67,8 @@ class Definitions:
                 elif element.tag.lower() == "scalingbase":
                     self._scalings.setdefault(element.get("name"), Scaling(
                         element.get("units", ""), element.get("expression"),
-                        _decimals(element.get("format", "0.00"))))
+                        _decimals(element.get("format", "0.00"), element.get("expression")),
+                        element.get("to_byte")))
         if not self._roms:
             raise DefinitionError(f"no definitions found in {folder}")
 
@@ -141,6 +144,51 @@ class Definitions:
         table.y_axis = self._axis(layers, "Y Axis", count_rows, rom)
         return table
 
+    def is_editable(self, xmlid, name):
+        """Whether write_cells() supports a table. Switches are read-only."""
+        layers = self._tables(xmlid)[name]
+        return (self._scaling(layers).to_raw is not None
+                and not any(layer.find("bit") is not None for layer in layers))
+
+    def write_cells(self, xmlid, name, rom, cells):
+        """Return a new Rom with {(row, column): value} stored in a table.
+
+        Each value is rounded to the nearest one the ROM can hold. Raises
+        DefinitionError, changing nothing, if any is out of range. Checksums
+        are left alone; repair them with fix() before using the result.
+        """
+        if not self.is_editable(xmlid, name):
+            raise DefinitionError(f"{name} cannot be edited")
+        layers = self._tables(xmlid)[name]
+        attrs, scaling = _merge(layers), self._scaling(layers)
+        cols, count_rows = int(attrs.get("sizex", 1)), int(attrs.get("sizey", 1))
+        code = ">" + STORAGE[attrs["storagetype"]]
+        width = struct.calcsize(code)
+        base = int(attrs["storageaddress"], 16)
+        _read(rom, attrs, cols * count_rows)        # checks the bounds
+        data = bytearray(rom.data)
+        for (row, column), value in cells.items():
+            if not (0 <= row < count_rows and 0 <= column < cols):
+                raise DefinitionError(f"{name} has no cell {row}, {column}")
+            offset = base + (row * cols + column) * width
+            old, = struct.unpack_from(code, data, offset)
+            raw = evaluate(scaling.to_raw, value)
+            if not math.isfinite(raw):
+                raise DefinitionError(f"{value:g} cannot be stored in {name}")
+            if code != ">f":
+                raw = round(raw)
+                if "mask" in attrs:
+                    # The other bits belong to a different table.
+                    mask = int(attrs["mask"], 16)
+                    if raw < 0 or raw & ~mask:
+                        raise DefinitionError(f"{value:g} is out of range for {name}")
+                    raw |= old & ~mask
+            try:
+                struct.pack_into(code, data, offset, raw)
+            except (struct.error, OverflowError):
+                raise DefinitionError(f"{value:g} is out of range for {name}") from None
+        return Rom(data)
+
     def _axis(self, layers, kind, size, rom):
         found = [axis for layer in layers for axis in layer.findall("table")
                  if axis.get("type", "").endswith(kind)]
@@ -194,7 +242,7 @@ class Definitions:
             raise DefinitionError(f"unknown scaling {base!r}")
         scaling = self._scalings[base]
         return Scaling(element.get("units", scaling.units), scaling.expression,
-                       scaling.decimals)
+                       scaling.decimals, scaling.to_raw)
 
 
 def evaluate(expression, x):
@@ -249,9 +297,16 @@ def _checksum(element, rom_size):
     return checksum
 
 
-def _decimals(number_format):
-    """Decimal places in a format such as "0.00"."""
-    return len(number_format.split()[0].partition(".")[2])
+def _decimals(number_format, expression):
+    """Decimal places in a format such as "0.00".
+
+    Raised, up to 6, where that format would hide a change of one raw step.
+    """
+    places = len(number_format.split()[0].partition(".")[2])
+    step = abs(evaluate(expression, 1) - evaluate(expression, 0))
+    if 0 < step < math.inf:
+        places = max(places, min(6, math.ceil(-math.log10(step))))
+    return places
 
 
 def _merge(layers):

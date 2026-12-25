@@ -1,4 +1,4 @@
-"""Start the ROM viewer: python -m tuner [rom]. GPLv3."""
+"""Start the ROM editor: python -m tuner [rom]. GPLv3."""
 
 import sys
 

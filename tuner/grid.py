@@ -2,17 +2,30 @@
 
 import math
 
-from PySide6.QtCore import QAbstractTableModel, Qt
+from PySide6.QtCore import QAbstractTableModel, Qt, Signal
 from PySide6.QtGui import QColor, QFont
 
 LOW, MIDDLE, HIGH = QColor("#2f6fb5"), QColor("#f4f1ea"), QColor("#c8452f")
 
 
 class GridModel(QAbstractTableModel):
-    def __init__(self, table, other=None, difference=False, parent=None):
+    edited = Signal(int, int, float)    # row, column, new value
+
+    def __init__(self, table, other=None, difference=False, other_label="other ROM",
+                 editable=False, parent=None):
         """Show `table`; with `other`, mark or show what differs from it."""
         super().__init__(parent)
+        self._set(table, other, difference, other_label, editable)
+
+    def update(self, *args):
+        """Show new contents of the same shape, keeping the selection."""
+        self._set(*args)
+        self.dataChanged.emit(self.index(0, 0),
+                              self.index(self.rowCount() - 1, self.columnCount() - 1))
+
+    def _set(self, table, other, difference, other_label, editable):
         self.table, self.other, self.difference = table, other, difference
+        self.other_label, self.editable = other_label, editable
         self.values = table.rows
         if difference:
             self.values = [[b - a if a != b else 0 for a, b in zip(row, other_row)]
@@ -33,7 +46,7 @@ class GridModel(QAbstractTableModel):
         if not index.isValid():
             return None
         value = self.values[index.row()][index.column()]
-        if role == Qt.DisplayRole:
+        if role in (Qt.DisplayRole, Qt.EditRole):
             return format_value(value, self.table.decimals, self.difference)
         if role == Qt.TextAlignmentRole:
             return Qt.AlignCenter
@@ -51,8 +64,23 @@ class GridModel(QAbstractTableModel):
             decimals = self.table.decimals
             a = self.table.rows[index.row()][index.column()]
             b = self.other.rows[index.row()][index.column()]
-            return f"This ROM {format_value(a, decimals)}, other {format_value(b, decimals)}"
+            return f"Now {format_value(a, decimals)}, {self.other_label} {format_value(b, decimals)}"
         return None
+
+    def flags(self, index):
+        flags = super().flags(index)
+        return flags | Qt.ItemIsEditable if self.editable else flags
+
+    def setData(self, index, text, role=Qt.EditRole):
+        # Text that was not touched must not round the stored value.
+        if role != Qt.EditRole or text == self.data(index):
+            return False
+        try:
+            value = float(text)
+        except ValueError:
+            return False
+        self.edited.emit(index.row(), index.column(), value)
+        return True
 
     def is_changed(self, row, column):
         return (self.other is not None

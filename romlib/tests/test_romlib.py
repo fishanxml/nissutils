@@ -1,5 +1,6 @@
 import contextlib
 import io
+import math
 import os
 import struct
 import tempfile
@@ -18,7 +19,7 @@ STD = (0x6640, 0x6638)
 TABLE = 0x8000
 
 SCALINGS = """<roms>
-<scalingbase name="Half" units="%" expression="(x*0.5)-1"/>
+<scalingbase name="Half" units="%" expression="(x*0.5)-1" to_byte="(x+1)/0.5"/>
 <scalingbase name="RPM" units="RPM" expression="x*50"/>
 """
 
@@ -183,6 +184,23 @@ class SyntheticTest(unittest.TestCase):
         flags = defs.read_table("AB101", "Flags", rom)
         self.assertEqual(flags.bits, {"A": False, "B": True})
 
+    def test_writes_cells(self):
+        defs, rom = self.definitions(), Rom(self.stock)
+        new = defs.write_cells("AB101", "Map", rom, {(0, 1): 7.1, (1, 2): 0})
+        self.assertEqual(defs.read_table("AB101", "Map", new).rows, [[0, 7, 2], [3, 4, 0]])
+        # The top bit of the last cell is outside the mask, so it must survive.
+        self.assertEqual(new.data[TABLE:TABLE + 6], bytes([2, 16, 6, 8, 10, 0x80 | 2]))
+        self.assertEqual(new.data[TABLE + 6:], rom.data[TABLE + 6:])
+        self.assertEqual(rom.data, self.stock)
+
+    def test_refuses_bad_writes(self):
+        defs, rom = self.definitions(), Rom(self.stock)
+        for name, cells in (("Map", {(0, 0): 63}), ("Map", {(0, 0): -2}),
+                            ("Map", {(0, 0): float("inf")}), ("Map", {(2, 0): 1}),
+                            ("Flags", {(0, 0): 1})):
+            with self.subTest(name=name, cells=cells), self.assertRaises(DefinitionError):
+                defs.write_cells("AB101", name, rom, cells)
+
     def test_expressions_are_restricted(self):
         self.assertEqual(evaluate("sqrt(x*4)-1", 9), 5)
         with self.assertRaises(DefinitionError):
@@ -218,7 +236,13 @@ class RealRomTest(unittest.TestCase):
                 self.assertEqual(verify(rom.data, checksums), [])
                 self.assertEqual(fix(rom.data, checksums), rom.data)
                 for name in defs.table_names(xmlid):
-                    defs.read_table(xmlid, name, rom)
+                    table = defs.read_table(xmlid, name, rom)
+                    if defs.is_editable(xmlid, name):
+                        # Writing back what was read must change nothing.
+                        cells = {(r, c): value for r, row in enumerate(table.rows)
+                                 for c, value in enumerate(row) if math.isfinite(value)}
+                        same = defs.write_cells(xmlid, name, rom, cells)
+                        self.assertEqual(same.data, rom.data, name)
 
                 # Edit a table and a byte inside the block checksum, repair,
                 # then undo the edit and check the original comes back.

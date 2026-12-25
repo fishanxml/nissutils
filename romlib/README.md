@@ -13,8 +13,10 @@ Run it from the top of the repository:
 `fix` writes a new file, and only when it can confirm where every checksum is.
 If it refuses, pass the unmodified ROM with `--reference`.
 
-Not supported yet: SH705822 ROMs (350Z HR), which use a different checksum, and
-changing table values.
+Not supported yet: SH705822 ROMs (350Z HR), which use a different checksum.
+
+From Python, `Definitions.write_cells()` changes table values. Run `fix()` on the
+result before using it.
 
 `compare.py` lists the tables that differ between two ROMs.
 
