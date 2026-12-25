@@ -1,5 +1,5 @@
 address,kind,bits,value,name,read_by_functions
-0x062C8,scalar,8,2,,29A20
+0x062C8,scalar,8,2,Consult Ignition Timing Adjustment Limits,29A20
 0x062C9,scalar,8,254,,29A20
 0x062CA,scalar,8,50,Ignition advance upper clamp,2BC62
 0x062CB,scalar,8,251,,2848C
@@ -345,7 +345,7 @@ address,kind,bits,value,name,read_by_functions
 0x06493,scalar,8,0,,27CA6
 0x06494,scalar,8,0,,27CA6
 0x06495,scalar,8,0,,119BC 2C004
-0x06497,scalar,8,32,,29BD2
+0x06497,scalar,8,32,Dilution Modification Coefficient,29BD2
 0x06498,scalar,8,0,,7BA9C 7C2AE 7E150
 0x06499,scalar,8,30,,7BA9C 7C2AE 7E150
 0x0649A,scalar,8,30,,78A06 7A058 7A894 7C2AE 7D54E 7E150
@@ -488,7 +488,7 @@ address,kind,bits,value,name,read_by_functions
 0x06553,scalar,8,36,,2AC6E
 0x06554,scalar,8,160,,2AC6E
 0x06555,scalar,8,8,,2AC6E
-0x06556,scalar,8,0,,2AC6E
+0x06556,scalar,8,0,Dwell TIM Coefficient,2AC6E
 0x06557,scalar,8,1,,2AC6E
 0x06559,scalar,8,255,,4D964
 0x0655A,scalar,8,33,,3640E
@@ -507,7 +507,7 @@ address,kind,bits,value,name,read_by_functions
 0x06569,scalar,8,0,,6E634 6E6A2 6E9C4
 0x0656A,scalar,8,10,,42444 424DC
 0x0656B,scalar,8,255,,121BC 6EC02 6EE50
-0x0656C,scalar,8,0,,29AC2
+0x0656C,scalar,8,0,EGR Modification Coefficient,29AC2
 0x0656D,scalar,8,0,,6E0D8
 0x0656E,scalar,8,0,,6E19A
 0x0656F,scalar,8,0,,6DDC8
@@ -611,7 +611,7 @@ address,kind,bits,value,name,read_by_functions
 0x06608,scalar,8,20,,657A6 66DC8
 0x06609,scalar,8,120,,2F87E
 0x0660A,scalar,8,128,,2F650
-0x0660B,scalar,8,0,,3D088
+0x0660B,scalar,8,0,CO Variable Flag,3D088
 0x0660C,scalar,8,45,,42AB8
 0x0660D,scalar,8,10,,2DCDE 34454
 0x0660E,scalar,8,8,,1F3EC
@@ -652,8 +652,8 @@ address,kind,bits,value,name,read_by_functions
 0x06649,scalar,8,10,,208AE 7E150
 0x0664A,scalar,8,1,,58C6A 5C294
 0x0664B,scalar,8,0,,2BC62
-0x0664C,scalar,8,0,,3D088
-0x0664D,scalar,8,0,,3CE8C
+0x0664C,scalar,8,0,KTRM Variable Flag,3D088
+0x0664D,scalar,8,0,TFBYA Variable Flag,3CE8C
 0x0664E,scalar,8,160,,1E9AC
 0x0664F,scalar,8,0,,223E4
 0x06650,scalar,8,35,,223E4
@@ -940,8 +940,8 @@ address,kind,bits,value,name,read_by_functions
 0x0679C,scalar,8,30,,476C8
 0x0679E,scalar,8,15,,8244E
 0x0679F,scalar,8,224,,291A2
-0x067A1,scalar,8,179,,29DA8
-0x067A2,scalar,8,25,,29BD2
+0x067A1,scalar,8,179,Ignition Timing Main Constant,29DA8
+0x067A2,scalar,8,25,War Way Speed Weight Constant,29BD2
 0x067A4,scalar,8,0,,257D4
 0x067A5,scalar,8,0,,257D4
 0x067A6,scalar,8,20,,58CD2
@@ -957,7 +957,7 @@ address,kind,bits,value,name,read_by_functions
 0x067B1,scalar,8,160,,58CD2
 0x067B2,scalar,8,20,,58CD2 5AD1C
 0x067B3,scalar,8,80,,58CD2 5AD1C
-0x067B4,scalar,8,128,,5BB1C
+0x067B4,scalar,8,128,TINT Compensation Permission Flag,5BB1C
 0x067B5,scalar,8,6,,58CD2
 0x067B6,scalar,8,6,,58CD2
 0x067B7,scalar,8,112,,58CD2
@@ -1208,7 +1208,7 @@ address,kind,bits,value,name,read_by_functions
 0x068F9,scalar,8,0,,7766E
 0x068FA,scalar,8,2,,7766E 79570 79D72
 0x068FB,scalar,8,10,,76F62 7766E
-0x068FC,scalar,8,64,,4E20A 4F930 50834 50F56 519D8 51C32 51DC4 52130 526A0 52962 52DF0 52EA8 5308E 53990 53E0C 86D58 8A5FA 8A9D4
+0x068FC,scalar,8,64,Electronic Throttle Control Flags,4E20A 4F930 50834 50F56 519D8 51C32 51DC4 52130 526A0 52962 52DF0 52EA8 5308E 53990 53E0C 86D58 8A5FA 8A9D4
 0x068FD,scalar,8,32,,51BAA 51C32 5281A 52962 54192
 0x068FE,scalar,8,117,,2FF74
 0x06900,scalar,8,0,,24D16
@@ -1264,7 +1264,7 @@ address,kind,bits,value,name,read_by_functions
 0x06937,scalar,8,15,,1DF90
 0x06938,scalar,8,0,,343AC
 0x06939,scalar,8,161,,1DF90
-0x0693A,scalar,8,10,,10384 2BC62
+0x0693A,scalar,8,10,Retard Side Maximum Change Width,10384 2BC62
 0x0693B,scalar,8,160,,587AE
 0x0693C,scalar,8,254,,3CE8C
 0x0693D,scalar,8,80,,587AE
@@ -1324,7 +1324,7 @@ address,kind,bits,value,name,read_by_functions
 0x06980,scalar,8,109,,33724 337FC
 0x06981,scalar,8,123,,33724
 0x06983,scalar,8,100,,119BC 52BBC
-0x06984,scalar,8,20,,2AF44
+0x06984,scalar,8,20,Ignition Timing Compensation Retard Limiter,2AF44
 0x06985,scalar,8,26,,32F9E
 0x06986,scalar,8,90,,C7CE 32C24 32F9E
 0x06987,scalar,8,110,,C7CE 32C24 32F9E
@@ -1409,11 +1409,11 @@ address,kind,bits,value,name,read_by_functions
 0x069F7,scalar,8,11,,6D50C
 0x069F8,scalar,8,17,,6CAE4
 0x069F9,scalar,8,20,,121BC 6D86C
-0x069FA,scalar,8,73,,4CB08 50036 51B52 51C32 51DC4 526A0 527DC 52962 62F94 63350 6360E 636C8 63D64 73AE4 85540 86D58 8A4BC 8A5FA 8A9D4 8BA68 8BB82 8BEB8 8BF34 8C448 8C600 8C908 8CAD0 8CC84 8D0AE 8D148 8D194
-0x069FB,scalar,8,9,,8A5FA 8A9D4 8BDD8 8BF34
-0x069FC,scalar,8,9,,12FB0 1F5BC 1F5DA 1F748 35CA8 35CEA 35FE8 360D0 362A2 5E14C 5E1F4 5EBAA 5F9F0 5FFB4 6B7DC 6BA42 6BAFC 6C5DC 6CFE0 6D05E 6D50C 6D7AC 6DA96 6DC20 7E07C
-0x069FD,scalar,8,2,,4CC46
-0x069FF,scalar,8,128,,1E71A 1E74C 1E7A6 1E7C2
+0x069FA,scalar,8,73,Cruise Control Specifications Choice Flags,4CB08 50036 51B52 51C32 51DC4 526A0 527DC 52962 62F94 63350 6360E 636C8 63D64 73AE4 85540 86D58 8A4BC 8A5FA 8A9D4 8BA68 8BB82 8BEB8 8BF34 8C448 8C600 8C908 8CAD0 8CC84 8D0AE 8D148 8D194
+0x069FB,scalar,8,9,"Cruise Control, PTD Open-Degree Operation Switching Flag",8A5FA 8A9D4 8BDD8 8BF34
+0x069FC,scalar,8,9,O2/S System Choice Flag,12FB0 1F5BC 1F5DA 1F748 35CA8 35CEA 35FE8 360D0 362A2 5E14C 5E1F4 5EBAA 5F9F0 5FFB4 6B7DC 6BA42 6BAFC 6C5DC 6CFE0 6D05E 6D50C 6D7AC 6DA96 6DC20 7E07C
+0x069FD,scalar,8,2,Control Switching Flag,4CC46
+0x069FF,scalar,8,128,QH0 Operation Flags,1E71A 1E74C 1E7A6 1E7C2
 0x06A02,scalar,8,129,,1EEBE 1F84C 22904 2BC62 2FE6C 323B8 34234 343AC 4683A 50304 83FBA
 0x06A03,scalar,8,160,,154E4 23974 4EE4C 4EF9C 4F0D8 4F1F8 4F32E 4F43A 73F62 8228E 8244E
 0x06A04,scalar,8,0,,4D876 4D964 4E574 4E5B4
@@ -1425,7 +1425,7 @@ address,kind,bits,value,name,read_by_functions
 0x06A0A,scalar,8,80,,76F62 7766E
 0x06A0B,scalar,8,128,,2848C 2962C 29840 42E08 6F87C
 0x06A0D,scalar,8,128,,15F9C 1AA8C 1BF88 1C460 1E668 1EEBE 22110 223E4 22904 23672 23A0E 24254 24BD8 25D64 2606C 29E82 2CC9C 2D1D6 2D26E 2D3B6 2D420 2D5D8 2D8E2 2DCDE 301B4 34234 42CFA 4304A 436B4 4389E 43A06 43A9C 43B6C 43C0C 43E2A 44214 444B2 4486C 4EA48 4EC60 4EE4C 4EF9C 4F0D8 4F1F8 4F32E 4F580 50834 51280 51314 51594 518BC 52130 52DF0 5308E 53A18 541E8 636C8 699B0 6F3B4 85540 86D58 8A5FA 8A9D4 8BF34 8CAD0
-0x06A0E,scalar,8,0,,2F76C
+0x06A0E,scalar,8,0,KATHOS Choice Flag,2F76C
 0x06A0F,scalar,8,46,,301B4
 0x06A10,scalar,8,224,,1CBB4 1EEBE 1F84C 22904 2FE6C 31276 323B8 324DA 328D4 34234 41E80 4683A 50304 83FBA
 0x06A14,scalar,8,0,,6DEB4 6E6A2
@@ -1451,7 +1451,7 @@ address,kind,bits,value,name,read_by_functions
 0x06A30,scalar,8,100,,23A0E
 0x06A31,scalar,8,25,,30674
 0x06A33,scalar,8,140,,6FB88
-0x06A34,scalar,8,14,,29DA8
+0x06A34,scalar,8,14,Ignition Delay Time,29DA8
 0x06A35,scalar,8,254,,74AEC
 0x06A36,scalar,8,63,,7035A
 0x06A37,scalar,8,0,,366E4
@@ -1459,10 +1459,10 @@ address,kind,bits,value,name,read_by_functions
 0x06A3F,scalar,8,5,,657A6
 0x06A40,scalar,8,100,,1C974
 0x06A41,scalar,8,40,,3D35A
-0x06A44,scalar,8,0,,4F32E
+0x06A44,scalar,8,0,The Whole Area Torque Going Down Control Switching Flag,4F32E
 0x06A45,scalar,8,250,,34CF2 352DC
 0x06A46,scalar,8,13,,34CF2 352DC
-0x06A49,scalar,8,114,,2AC6E
+0x06A49,scalar,8,114,Dwell Limits,2AC6E
 0x06A4A,scalar,8,6,,2AC6E
 0x06A4B,scalar,8,255,,19E3E 6ED10 6EDAC
 0x06A4C,scalar,8,255,,121BC 6DF78
@@ -1959,9 +1959,9 @@ address,kind,bits,value,name,read_by_functions
 0x06D76,scalar,16,0,,685E4
 0x06D78,scalar,16,77,,573A0 685E4 68C10
 0x06D7C,scalar,16,1536,,3939A
-0x06D80,scalar,16,32000,,40506
+0x06D80,scalar,16,32000,STFT Compensation Limits,40506
 0x06D82,scalar,16,19200,,40506
-0x06D84,scalar,16,19200,,367AA 36E32 3C520
+0x06D84,scalar,16,19200,Short Term Fuel Trim Limits,367AA 36E32 3C520
 0x06D86,scalar,16,32000,,367AA 36E32 3C520
 0x06D88,scalar,16,227,,53AD0 8A9D4 8CAD0
 0x06D8A,scalar,16,227,,8A9D4 8CAD0
@@ -2178,7 +2178,7 @@ address,kind,bits,value,name,read_by_functions
 0x06F8E,scalar,16,0,,4F580
 0x06F90,scalar,16,250,,5BFB0
 0x06F92,scalar,16,813,,52244 52470
-0x06F94,scalar,16,10834,,2FF74
+0x06F94,scalar,16,10834,Injector Magnification Reciprocal Number,2FF74
 0x06F98,scalar,16,216,,890DA
 0x06FA6,scalar,16,254,,24ECE
 0x06FA8,scalar,16,528,Rev Limit (Fuel Cut - 3D),2CE0A
@@ -2306,7 +2306,7 @@ address,kind,bits,value,name,read_by_functions
 0x070F2,scalar,16,228,,121BC
 0x070F4,scalar,16,126,,34E06
 0x070F6,scalar,16,65535,,7B2AA
-0x070F8,scalar,16,6350,,2AC6E
+0x070F8,scalar,16,6350,Dwell VB Coefficient,2AC6E
 0x070FA,scalar,16,52428,,534B4
 0x070FC,scalar,16,24,,121BC 1DF90
 0x070FE,scalar,16,5606,,3F538

@@ -105,13 +105,14 @@ Two things in it were not taken over:
 `matched.csv` lists names carried over from another ROM, currently `CF48D` (350Z,
 firmware `6GIZ7N4`). For each table address in the donor's definition, the code that loads
 it was located in this ROM by comparing instruction sequences and matched RAM variables,
-and the address loaded here was read off.
+and the address used here was read off. Both ROMs were run through the same dataflow
+analysis, so reads through base pointers and computed addresses are followed too.
 
-* **Test:** on names whose address here was already known, the method recovered 53. Two
+* **Test:** on names whose address here was already known, the method recovered 73. Two
   others came out swapped: "Misfire Diagnosis Basic Map" and "Map A", where the result
   agrees with `CE806.xml` instead of `CE811.xml`. The `CE811` names were left in place.
-* **Coverage:** most donor names were not matched. The donor is a later ECU with different
-  code, and some addresses are reached through a base pointer, which this method misses.
+* **Coverage:** many donor names were still not matched. The donor is a later ECU with
+  different code.
 * **Confidence:** `matched` is weaker than `ce811`. Identical stock values support a match,
   but say little for tables that are flat (all 0, 128 or 255).
 

@@ -1,4 +1,5 @@
 address,name,category,rows,cols,bytes_per_cell,expression,units,donor,donor_address,values_identical
+0x062C8,Consult Ignition Timing Adjustment Limits,Ignition Timing,2,1,1,x,-,CF48D,0x07AD0,1
 0x062CA,Advance Side Limiter,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07AD2,1
 0x06328,Ignition Timing Initial Value,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B35,1
 0x06329,Advance Side Maximum Change Width,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B36,1
@@ -6,6 +7,32 @@ address,name,category,rows,cols,bytes_per_cell,expression,units,donor,donor_addr
 0x0632B,Advance Side Maximum Change Width (2),Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B38,1
 0x06375,Ignition Timing Compensation Advance Limiter,Ignition Timing,1,1,1,x,Degrees,CF48D,0x07B8B,1
 0x06433,C/S Backup Excuse Flag,Options,1,1,1,x,,CF48D,0x07C61,1
+0x06497,Dilution Modification Coefficient,Ignition Timing,1,1,1,x*1.5625,%,CF48D,0x07CCA,1
+0x06556,Dwell TIM Coefficient,Ignition Timing,1,1,1,x*0.02,Seconds,CF48D,0x07DA0,1
+0x0656C,EGR Modification Coefficient,Ignition Timing,1,1,1,x*1.5625,%,CF48D,0x07DB6,1
+0x0660B,CO Variable Flag,Options,1,1,1,x,,CF48D,0x07E5F,1
+0x0664C,KTRM Variable Flag,Options,1,1,1,x,,CF48D,0x07EC0,1
+0x0664D,TFBYA Variable Flag,Options,1,1,1,x,,CF48D,0x07EC1,1
+0x067A1,Ignition Timing Main Constant,Ignition Timing,1,1,1,x*0.00390625,g,CF48D,0x0804B,1
+0x067A2,War Way Speed Weight Constant,Ignition Timing,1,1,1,x*125,g/m^3,CF48D,0x0804C,1
+0x067B4,TINT Compensation Permission Flag,Options,1,1,1,x,,CF48D,0x0805F,1
+0x06867,O2 Sensor Position Flags,Options,1,1,1,x,,CF48D,0x08123,1
+0x068FC,Electronic Throttle Control Flags,Options,1,1,1,x,,CF48D,0x081D5,1
+0x0693A,Retard Side Maximum Change Width,Ignition Timing,1,1,1,x,Degrees,CF48D,0x08221,1
+0x06984,Ignition Timing Compensation Retard Limiter,Ignition Timing,1,1,1,x,Degrees,CF48D,0x0826E,1
+0x069FA,Cruise Control Specifications Choice Flags,Options,1,1,1,x,,CF48D,0x082EE,1
+0x069FB,"Cruise Control, PTD Open-Degree Operation Switching Flag",Options,1,1,1,x,,CF48D,0x082EF,0
+0x069FC,O2/S System Choice Flag,Options,1,1,1,x,,CF48D,0x082F0,1
+0x069FD,Control Switching Flag,Options,1,1,1,x,,CF48D,0x082F1,1
+0x069FF,QH0 Operation Flags,Options,1,1,1,x,,CF48D,0x082F3,1
+0x06A0E,KATHOS Choice Flag,Options,1,1,1,x,,CF48D,0x08302,1
+0x06A34,Ignition Delay Time,Ignition Timing,1,1,1,x*0.01953125,ms,CF48D,0x08329,1
+0x06A44,The Whole Area Torque Going Down Control Switching Flag,Options,1,1,1,x,,CF48D,0x0833D,1
+0x06A49,Dwell Limits,Ignition Timing,1,2,1,x,Degrees,CF48D,0x08342,1
+0x06D80,STFT Compensation Limits,Fuel Delivery,1,2,2,x*0.00390625,Compensation (%),CF48D,0x08704,1
+0x06D84,Short Term Fuel Trim Limits,Fuel Delivery,1,2,2,x*0.00390625,Compensation (%),CF48D,0x08708,1
+0x06F94,Injector Magnification Reciprocal Number,Fuel Delivery,1,1,2,x*0.00610352,%,CF48D,0x08966,1
+0x070F8,Dwell VB Coefficient,Ignition Timing,1,1,2,x*128,mV^2,CF48D,0x08B36,1
 0x0913F,High Octane Knock Limit Map,Ignition Timing,3,3,1,x,Degrees,CF48D,0x0B421,1
 0x09148,High Detonation Knock Limit Map,Ignition Timing,3,3,1,x,Degrees,CF48D,0x0B42A,1
 0x0931E,"Time of Closed Loop, GOV-Neutral Compensation Table",Constants,1,1,1,x,,CF48D,0x0B658,1
