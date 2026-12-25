@@ -5,10 +5,11 @@ cli_utils/ (nisrom.c, nislib.c, nissan_romdefs.c), (c) fenugrec.
 """
 
 from .checksum import Checksum, ChecksumError, checksums_for, fix, verify
+from .compare import Comparison, compare
 from .definitions import DefinitionError, Definitions
 from .rom import Rom, RomError
 
 __all__ = [
-    "Checksum", "ChecksumError", "DefinitionError", "Definitions",
-    "Rom", "RomError", "checksums_for", "fix", "verify",
+    "Checksum", "ChecksumError", "Comparison", "DefinitionError", "Definitions",
+    "Rom", "RomError", "checksums_for", "compare", "fix", "verify",
 ]

@@ -16,6 +16,8 @@ If it refuses, pass the unmodified ROM with `--reference`.
 Not supported yet: SH705822 ROMs (350Z HR), which use a different checksum, and
 changing table values.
 
+`compare.py` lists the tables that differ between two ROMs.
+
 ## Tests
 
     python3 -m unittest discover -s romlib/tests -t .

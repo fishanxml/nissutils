@@ -22,6 +22,7 @@ class DefinitionError(Exception):
 class Scaling:
     units: str = ""
     expression: str = "x"
+    decimals: int = 2
 
 
 @dataclass
@@ -29,6 +30,8 @@ class Axis:
     name: str
     units: str
     values: list
+    decimals: int = 0
+    span: range | None = None       # bytes it occupies; None if not in the ROM
 
 
 @dataclass
@@ -39,6 +42,8 @@ class Table:
     units: str
     address: int
     rows: list                      # rows of scaled values
+    decimals: int
+    span: range                     # bytes the values occupy
     x_axis: Axis | None = None
     y_axis: Axis | None = None
     bits: dict = field(default_factory=dict)    # switch name -> bool
@@ -59,7 +64,8 @@ class Definitions:
                     self._roms[xmlid] = element
                 elif element.tag.lower() == "scalingbase":
                     self._scalings.setdefault(element.get("name"), Scaling(
-                        element.get("units", ""), element.get("expression")))
+                        element.get("units", ""), element.get("expression"),
+                        _decimals(element.get("format", "0.00"))))
         if not self._roms:
             raise DefinitionError(f"no definitions found in {folder}")
 
@@ -95,6 +101,11 @@ class Definitions:
         return sorted(name for name, layers in self._tables(xmlid).items()
                       if self._is_described(layers))
 
+    def category(self, xmlid, name):
+        """Category path of a table, such as ["Airflow", "Main"]."""
+        category = _merge(self._tables(xmlid)[name]).get("category", "")
+        return [part for part in category.split("//") if part]
+
     def undescribed_tables(self, xmlid):
         """Tables with an address but no usable format, so they cannot be read.
 
@@ -112,7 +123,7 @@ class Definitions:
         attrs = _merge(layers)
         cols, count_rows = int(attrs.get("sizex", 1)), int(attrs.get("sizey", 1))
         scaling = self._scaling(layers)
-        raw = _read(rom, attrs, cols * count_rows)
+        raw, span = _read(rom, attrs, cols * count_rows)
         values = [evaluate(scaling.expression, v) for v in raw]
         table = Table(
             name=name,
@@ -121,6 +132,8 @@ class Definitions:
             units=scaling.units,
             address=int(attrs["storageaddress"], 16),
             rows=[values[i * cols:(i + 1) * cols] for i in range(count_rows)],
+            decimals=scaling.decimals,
+            span=span,
         )
         for bit in (b for layer in layers for b in layer.findall("bit")):
             table.bits[bit.get("name")] = bool(raw[0] >> int(bit.get("position")) & 1)
@@ -140,9 +153,10 @@ class Definitions:
         if "storageaddress" not in attrs:
             return None
         scaling = self._scaling(found)
-        raw = _read(rom, attrs, size)
+        raw, span = _read(rom, attrs, size)
         return Axis(attrs.get("name", ""), scaling.units,
-                    [evaluate(scaling.expression, v) for v in raw])
+                    [evaluate(scaling.expression, v) for v in raw],
+                    scaling.decimals, span)
 
     def _chain(self, xmlid):
         """The definition followed by its ancestors, nearest first."""
@@ -179,7 +193,8 @@ class Definitions:
         if base not in self._scalings:
             raise DefinitionError(f"unknown scaling {base!r}")
         scaling = self._scalings[base]
-        return Scaling(element.get("units", scaling.units), scaling.expression)
+        return Scaling(element.get("units", scaling.units), scaling.expression,
+                       scaling.decimals)
 
 
 def evaluate(expression, x):
@@ -234,6 +249,11 @@ def _checksum(element, rom_size):
     return checksum
 
 
+def _decimals(number_format):
+    """Decimal places in a format such as "0.00"."""
+    return len(number_format.split()[0].partition(".")[2])
+
+
 def _merge(layers):
     """Combine attributes; the nearest definition wins."""
     merged = {}
@@ -253,10 +273,11 @@ def _read(rom, attrs, count):
         raise DefinitionError(f"unknown storage type {attrs.get('storagetype')!r}")
     offset = int(attrs["storageaddress"], 16)
     fmt = f">{count}{code}"
-    if offset + struct.calcsize(fmt) > len(rom.data):
+    span = range(offset, offset + struct.calcsize(fmt))
+    if span.stop > len(rom.data):
         raise DefinitionError(f"{attrs.get('name')} runs past the end of the ROM")
     values = struct.unpack_from(fmt, rom.data, offset)
     if "mask" in attrs:
         mask = int(attrs["mask"], 16)
         values = tuple(v & mask for v in values)
-    return list(values)
+    return list(values), span

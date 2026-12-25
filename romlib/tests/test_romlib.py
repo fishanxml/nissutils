@@ -51,6 +51,9 @@ CHILD = """<rom base="AB100"><romid><xmlid>AB101</xmlid>
 <internalidaddress>9000</internalidaddress><internalidstring>AB101</internalidstring>
 </romid></rom>"""
 
+A2L_FILES = {"ScalingData": SCALINGS, "A2L": BASE,
+             "AB100": PARENT % CHECKSUMS, "AB101": CHILD}
+
 
 def make_rom():
     """A valid synthetic SH705513 ROM."""
