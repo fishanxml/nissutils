@@ -63,6 +63,7 @@
 <CATEGORY index="0x3A" name="DTC enable flags"/>
 <CATEGORY index="0x3B" name="Constants"/>
 <CATEGORY index="0x3C" name="DTC enable bits"/>
+<CATEGORY index="0x3D" name="Overrun"/>
 </XDFHEADER>
 <XDFTABLE uniqueid="0xA982" flags="0x0">
     <title>Cranking Base Fuel Schedule Table</title>
@@ -172,7 +173,7 @@
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="5" />
     <CATEGORYMEM index="2" category="31" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Engine Speed (RPM)</units>
       <indexcount>8</indexcount>
@@ -223,7 +224,7 @@
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="5" />
     <CATEGORYMEM index="2" category="31" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Engine Speed (RPM)</units>
       <indexcount>8</indexcount>
@@ -1003,7 +1004,7 @@
     <description>Name and scaling from CE811 definition; address checked against 5ZVS8N02.</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="17" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="2" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedaddress="0x9027" mmedelementsizebits="8" mmedcolcount="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>QH0 Flow Quantity (%)</units>
       <indexcount>8</indexcount>
@@ -1218,7 +1219,7 @@
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
     <CATEGORYMEM index="2" category="15" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Coolant Temperature (Fahrenheit)</units>
       <indexcount>16</indexcount>
@@ -1277,7 +1278,7 @@
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
     <CATEGORYMEM index="2" category="15" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Coolant Temperature (Fahrenheit)</units>
       <indexcount>16</indexcount>
@@ -1336,7 +1337,7 @@
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
     <CATEGORYMEM index="2" category="15" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Coolant Temperature (Fahrenheit)</units>
       <indexcount>16</indexcount>
@@ -1395,7 +1396,7 @@
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
     <CATEGORYMEM index="2" category="15" />
-    <XDFAXIS id="x" uniqueid="0x0">
+    <CATEGORYMEM index="3" category="62" /><XDFAXIS id="x" uniqueid="0x0">
       <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
       <units>Coolant Temperature (Fahrenheit)</units>
       <indexcount>16</indexcount>
@@ -5306,4 +5307,8 @@
 <XDFFLAG uniqueid="0x100377" flags="0x0"><title>P0797 - Pressure Control Solenoid 'C' Stuck On</title><description>DTC 17, bit 30 of the word at 0xB4A0. Set in stock: no.</description><CATEGORYMEM index="0" category="61"/><EMBEDDEDDATA mmedaddress="0xB4A0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><mask>0x40</mask></XDFFLAG>
 <XDFFLAG uniqueid="0x100378" flags="0x0"><title>P0882 - TCM Power Input Signal Low</title><description>DTC 17, bit 31 of the word at 0xB4A0. Set in stock: no.</description><CATEGORYMEM index="0" category="61"/><EMBEDDEDDATA mmedaddress="0xB4A0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><mask>0x80</mask></XDFFLAG>
 <XDFCONSTANT uniqueid="0x100379"><title>Flags 1</title><description>Flag byte from the CE811 definition; its bits are not named there.</description><CATEGORYMEM index="0" category="60"/><EMBEDDEDDATA mmedaddress="0x6A0D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><MATH equation="X"><VAR id="X"/></MATH></XDFCONSTANT>
+<XDFCONSTANT uniqueid="0x10037A"><title>Overrun ignition countdown</title><description>Reloads a countdown while the throttle is open. While it is non-zero after closing (warm, neutral flag off), idle ignition table 0x952E is used; otherwise 0x9526. Time unit not determined. Traced from code.</description><CATEGORYMEM index="0" category="62"/><EMBEDDEDDATA mmedaddress="0x666A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><units>ticks</units><decimalpl>0</decimalpl><MATH equation="X"><VAR id="X"/></MATH></XDFCONSTANT>
+<XDFCONSTANT uniqueid="0x10037B"><title>Overrun ignition warm coolant threshold</title><description>Coolant value at or above which table 0x952E may be used (4 counts of hysteresis). Scaling x-50 is inferred. Traced from code.</description><CATEGORYMEM index="0" category="62"/><EMBEDDEDDATA mmedaddress="0x666B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><units>degC</units><decimalpl>0</decimalpl><MATH equation="X-50"><VAR id="X"/></MATH></XDFCONSTANT>
+<XDFCONSTANT uniqueid="0x10037C"><title>Fuel cut and restore speed offset</title><description>Added to the Bosch and JECS fuel cut and restore speeds while bit 7 of RAM 0xFFFF35CC is set. Meaning of that flag not identified.</description><CATEGORYMEM index="0" category="62"/><EMBEDDEDDATA mmedaddress="0x6522" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0"/><units>rpm</units><decimalpl>0</decimalpl><MATH equation="X*25"><VAR id="X"/></MATH></XDFCONSTANT>
+<XDFTABLE uniqueid="0x10037D" flags="0x0"><title>Minimum fuel restore speed</title><description>Floor applied to the fuel restore speeds. Column input is RAM 0xFFFF8484 against thresholds at 0x9199 (raw, units not identified). Traced from code.</description><CATEGORYMEM index="0" category="62"/><XDFAXIS id="x" uniqueid="0x0"><indexcount>4</indexcount><LABEL index="0" value="6"/><LABEL index="1" value="8"/><LABEL index="2" value="12"/><LABEL index="3" value="32"/><MATH equation="X"><VAR id="X"/></MATH></XDFAXIS><XDFAXIS id="y" uniqueid="0x0"><indexcount>1</indexcount><LABEL index="0" value="0"/><MATH equation="X"><VAR id="X"/></MATH></XDFAXIS><XDFAXIS id="z"><EMBEDDEDDATA mmedaddress="0x99C0" mmedelementsizebits="8" mmedrowcount="1" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0"/><units>rpm</units><decimalpl>0</decimalpl><MATH equation="X*25"><VAR id="X"/></MATH></XDFAXIS></XDFTABLE>
 </XDFFORMAT>

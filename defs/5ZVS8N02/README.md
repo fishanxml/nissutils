@@ -116,6 +116,21 @@ analysis, so reads through base pointers and computed addresses are followed too
 * **Confidence:** `matched` is weaker than `ce811`. Identical stock values support a match,
   but say little for tables that are flat (all 0, 128 or 255).
 
+## Overrun (closed throttle)
+
+The XDF has an `Overrun` category with the fuel cut and restore tables, idle ignition tables
+`0x952E` and `0x9526`, deceleration fuel compensation `0x76ED`, and four items traced from
+the code (`0x29EFC`, `0x2D5D8`, `0x2D8E2`):
+
+| address | item |
+|---|---|
+| `0x666A` | countdown that keeps `0x952E` in use after the throttle closes; time unit unknown |
+| `0x666B` | warm coolant threshold for `0x952E` (stock 105, read as 55 degC) |
+| `0x6522` | offset added to fuel cut and restore speeds under an unidentified flag (stock 600 rpm) |
+| `0x99C0` | minimum fuel restore speeds (4 values, thresholds at `0x9199`) |
+
+These come from reading the code and have not been checked by logging or on a car.
+
 ## Lookup library
 
 All tables have a fixed size set by the entry point called; there are no table descriptors.

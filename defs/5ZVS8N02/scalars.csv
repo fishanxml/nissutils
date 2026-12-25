@@ -444,7 +444,7 @@ address,kind,bits,value,name,read_by_functions
 0x0651E,scalar,8,100,,119BC 4389E
 0x06520,scalar,8,255,,31378
 0x06521,scalar,8,255,,31378
-0x06522,scalar,8,24,,2D5D8 2D8E2
+0x06522,scalar,8,24,Fuel cut and restore speed offset,2D5D8 2D8E2
 0x06523,scalar,8,20,,42E08
 0x06524,scalar,8,120,,42E08 44BA8
 0x06525,scalar,8,10,,121BC 6FDC4 6FF5E
@@ -675,8 +675,8 @@ address,kind,bits,value,name,read_by_functions
 0x06667,scalar,8,125,,7DEC0
 0x06668,scalar,8,38,,22904
 0x06669,scalar,8,158,,29EFC
-0x0666A,scalar,8,75,,119BC 29EFC
-0x0666B,scalar,8,105,,29EFC
+0x0666A,scalar,8,75,Overrun ignition countdown (holds 0x952E),119BC 29EFC
+0x0666B,scalar,8,105,Overrun ignition warm coolant threshold,29EFC
 0x0666D,scalar,8,128,,28F12
 0x0666E,scalar,8,128,,28F12
 0x0666F,scalar,8,96,,2ED2C
